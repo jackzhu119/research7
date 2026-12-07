@@ -1,0 +1,18 @@
+{
+  "README.md": {
+    "bytes": 690,
+    "sha256": "1dda5bf3d0b8ca554be0120e1f61c069b35f11f1d711ddba1d8b6ffb2c81f593"
+  },
+  "analysis/aperiodic_moments.py": {
+    "bytes": 1800,
+    "sha256": "a2bd326df878dd2e657956809645b158eaf1662064bd60e0ee319b12ffd9c740"
+  },
+  "examples/CheckRingCertificate.py": {
+    "bytes": 4239,
+    "sha256": "b7ca27b1a7283ea9008bd4d1133a2b4c08080890498293da7aac9ccea5121f8f"
+  },
+  "examples/counterbalance_materials.py": {
+    "bytes": 2884,
+    "sha256": "49acb5abfe4e55a89649d97e77fa64199f72f6fab296bf3d769cd165cd462a31"
+  }
+}
