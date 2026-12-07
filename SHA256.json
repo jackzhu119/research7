@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 3293,
-    "sha256": "de7f65550f8d808c1f66afa2e92533804651de10350dbe5d9af08195bfce1ce1"
+    "bytes": 3460,
+    "sha256": "4dc6294fe36d6ee20e0b5d681c11872866d8d7cf73544a7c781ac8abfcecd0d3"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -78,6 +78,18 @@
   "examples/exact_overlap/Exact-Rank-Proof.md": {
     "bytes": 5052,
     "sha256": "5fd7c51d07a60154617c5ac6f7120ff40595d1257253be8988489950f3be15fd"
+  },
+  "examples/native_schema/CheckSyntheticSchema.py": {
+    "bytes": 1130,
+    "sha256": "e97cebcd7aec5c35665663f95656fc51b1c9c20ed61473c45249a7348fadd8d7"
+  },
+  "examples/native_schema/Native-Schema-Audit.md": {
+    "bytes": 949,
+    "sha256": "5af78e097ffec79f53dd73bbe3a39e40c7bc00cdc8063f476eef3b85f0cf1c56"
+  },
+  "examples/native_schema/zip_range_mat_schema.py": {
+    "bytes": 7561,
+    "sha256": "c7d76aed9b544da2beb0491e2fb645c414c8efdb1397823091091a35fc13ba21"
   },
   "examples/native_window/Native-Window-Causality-Dec07.zip": {
     "bytes": 2592454,

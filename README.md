@@ -45,3 +45,7 @@ for a randomized instruction AUROC contrast.
 [Native window contract](examples/native_window/Native-Window-Contract.md)
 documents an event-aligned synthetic replay, including an unused missing
 suffix and examples of preprocessing order that can cross the cutoff.
+
+[Native schema audit](examples/native_schema/Native-Schema-Audit.md)
+provides a metadata-only ZIP and MATLAB verifier with a standalone
+compressed synthetic fixture.
