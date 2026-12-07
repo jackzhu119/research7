@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 968,
-    "sha256": "dc6ef4b81eee35119cb3f59ba162780f71d79c25156a9a0bf49c07dc03bb20ab"
+    "bytes": 1206,
+    "sha256": "2a60089fe200120bf2ad2827f3d9e2129ad984808d0c6100a3d39e44e6684da2"
   },
   "analysis/aperiodic_moments.py": {
     "bytes": 1800,
@@ -30,5 +30,9 @@
   "examples/counterbalance_materials.py": {
     "bytes": 2884,
     "sha256": "49acb5abfe4e55a89649d97e77fa64199f72f6fab296bf3d769cd165cd462a31"
+  },
+  "examples/spectral_leakage/Spectral-Leakage-Evidence-Dec07.zip": {
+    "bytes": 420414,
+    "sha256": "5a21e080cd5ac9880c51af7e7fe861662d5452769f523d39928b87a0b8ccb03a"
   }
 }

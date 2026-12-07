@@ -9,3 +9,5 @@
 `SHA256.json` records the byte counts and checksums of these source files.
 
 The `examples/active_support/` directory contains a deterministic finite-field rank witness and a separate minor checker for the fixed synthetic frequency supports in its protocol. The compressed evidence contains their complete synthetic outputs. Both programs require NumPy.
+
+The `examples/spectral_leakage/` evidence bundle includes a fixed synthetic leakage experiment and an independent singular-value check. The inputs are generated from the archived random seeds. The Python sources require NumPy and SciPy.
