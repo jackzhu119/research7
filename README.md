@@ -7,3 +7,5 @@
 `examples/counterbalance_materials.py` generates synthetic stimulus files using the Python standard library. See its `--help` output for its arguments.
 
 `SHA256.json` records the byte counts and checksums of these source files.
+
+The `examples/active_support/` directory contains a deterministic finite-field rank witness and a separate minor checker for the fixed synthetic frequency supports in its protocol. The compressed evidence contains their complete synthetic outputs. Both programs require NumPy.

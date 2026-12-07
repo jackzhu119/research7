@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 690,
-    "sha256": "1dda5bf3d0b8ca554be0120e1f61c069b35f11f1d711ddba1d8b6ffb2c81f593"
+    "bytes": 968,
+    "sha256": "dc6ef4b81eee35119cb3f59ba162780f71d79c25156a9a0bf49c07dc03bb20ab"
   },
   "analysis/aperiodic_moments.py": {
     "bytes": 1800,
@@ -10,6 +10,22 @@
   "examples/CheckRingCertificate.py": {
     "bytes": 4239,
     "sha256": "b7ca27b1a7283ea9008bd4d1133a2b4c08080890498293da7aac9ccea5121f8f"
+  },
+  "examples/active_support/Active-Support-Rank-Evidence-Dec07.zip": {
+    "bytes": 9804,
+    "sha256": "514675cb8e2814cfef8b101940aec05d87494fff0193663bac66e06785104e36"
+  },
+  "examples/active_support/Active-Support-Rank-Protocol-Dec07.json": {
+    "bytes": 1652,
+    "sha256": "72eaae42e0ca306778e4a5d00666dce560841e515ba5b517320eff10238fb5cd"
+  },
+  "examples/active_support/active_support_rank.py": {
+    "bytes": 4197,
+    "sha256": "362c54f0c64023613d315e41d227fc41460859d2ab8642be948da61318789ea7"
+  },
+  "examples/active_support/check_rank_witness.py": {
+    "bytes": 4695,
+    "sha256": "f4efbab9f9524657bb4662b28592b34fd6d2ad4057827fb10cbae3e147194db6"
   },
   "examples/counterbalance_materials.py": {
     "bytes": 2884,

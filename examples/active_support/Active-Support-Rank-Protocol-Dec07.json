@@ -1,0 +1,70 @@
+{
+  "study": "Exact active-support rank for global-cross-spectrum and aperiodic-block observations",
+  "observation": "3-by-500, 250Hz, four equal blocks, zero DC and Nyquist; uncentered lagged full cross-moments. Last lag-zero block follows from global moment.",
+  "witness_seed": 20261207,
+  "primes": [
+    3001,
+    4001
+  ],
+  "supports": [
+    {
+      "id": "1_to_30_hz",
+      "bins_inclusive": [
+        2,
+        60
+      ]
+    },
+    {
+      "id": "1_to_45_hz",
+      "bins_inclusive": [
+        2,
+        90
+      ]
+    },
+    {
+      "id": "1_to_60_hz",
+      "bins_inclusive": [
+        2,
+        120
+      ]
+    },
+    {
+      "id": "1_to_90_hz",
+      "bins_inclusive": [
+        2,
+        180
+      ]
+    },
+    {
+      "id": "all_interior",
+      "bins_inclusive": [
+        1,
+        249
+      ]
+    }
+  ],
+  "lag_families": {
+    "lag_zero": [
+      0
+    ],
+    "three_positive_lags": [
+      0,
+      1,
+      4,
+      12
+    ],
+    "six_positive_lags": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+    ]
+  },
+  "cause": "Test whether three and six within-tile lag families saturate local phase rank for fixed ideal band limits. Exact arithmetic tests rank, separately from global uniqueness or conditioning.",
+  "reporting": "Complete fixed support by family by prime table. Nonzero minor is a certified lower bound. Equal to the counting upper bound establishes generic rank. Signals, model weights and labels only synthetic.",
+  "code_sha256": "362c54f0c64023613d315e41d227fc41460859d2ab8642be948da61318789ea7",
+  "verifier_sha256": "f4efbab9f9524657bb4662b28592b34fd6d2ad4057827fb10cbae3e147194db6"
+}
