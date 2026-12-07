@@ -41,3 +41,7 @@ bound routine and the synthetic portion of independent verification.
 [Counterbalance history audit](examples/counterbalance_history/Counterbalance-Interpretation.md)
 documents synthetic native-event replay and an analytic carryover counterexample
 for a randomized instruction AUROC contrast.
+
+[Native window contract](examples/native_window/Native-Window-Contract.md)
+documents an event-aligned synthetic replay, including an unused missing
+suffix and examples of preprocessing order that can cross the cutoff.
