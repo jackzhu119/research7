@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 2563,
-    "sha256": "de0d5aada4fbb0addbeeb1d96c558779f021e83ed8735586fccd162a29988e5a"
+    "bytes": 2850,
+    "sha256": "3d63c48b63887924c0d7468a5d4419aa3349c99f4e077b993661375f7bcf3d5b"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -38,6 +38,14 @@
   "examples/active_support/check_rank_witness.py": {
     "bytes": 4695,
     "sha256": "f4efbab9f9524657bb4662b28592b34fd6d2ad4057827fb10cbae3e147194db6"
+  },
+  "examples/anchor_leakage/Analytic-Leakage-Controls-Dec07.zip": {
+    "bytes": 5055,
+    "sha256": "9c1015e676c78b468c98e914ebb3f23212306d1376232029408865b69de1b07d"
+  },
+  "examples/anchor_leakage/Leakage-Envelope.md": {
+    "bytes": 2899,
+    "sha256": "12bd60951a4cf8d8b4770e37b940cab87ae5ee32c7401da4578cdee65d12841c"
   },
   "examples/counterbalance_materials.py": {
     "bytes": 2884,

@@ -32,3 +32,8 @@ are both archived with their original frozen inputs.
 sparse, graph-linked observation design with a Fourier alias condition.
 Its archived synthetic comparison includes an independently checked
 collinear-topography collision.
+
+[Anchor leakage](examples/anchor_leakage/Leakage-Envelope.md) extends the
+uniform-anchor proof to a full spectrum with out-of-band energy. Its
+synthetic bundle contains the analytic cancellation examples, the generic
+bound routine and the synthetic portion of independent verification.
