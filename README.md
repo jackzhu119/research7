@@ -13,3 +13,7 @@ The `examples/active_support/` directory contains a deterministic finite-field r
 The `examples/spectral_leakage/` evidence bundle includes a fixed synthetic leakage experiment and an independent singular-value check. The inputs are generated from the archived random seeds. The Python sources require NumPy and SciPy.
 
 `analysis/phase_geometry.py` computes common-phase waveform derivatives, the Jacobian of local cross-moments, and maximum infinitesimal waveform speeds in a row-count SVD witness. At rank deficiency the witness can cover only part of the kernel. The module accepts arrays supplied by the caller and requires NumPy.
+
+The finite phase bound is implemented in the standard-library module
+[finite_phase_bound.py](analysis/finite_phase_bound.py). The derivation and
+numerical scope are documented in [Finite-Phase-Bound.md](analysis/Finite-Phase-Bound.md).

@@ -1,11 +1,19 @@
 {
   "README.md": {
-    "bytes": 1522,
-    "sha256": "19c9bd29ef216d82966a5e5bfd88baf0435baa8a5090439aa78e1c5f838704ea"
+    "bytes": 1759,
+    "sha256": "b88c439fef98879d2758f00ccdd46a9431b205ec775735dc5ad06d84127fcb41"
+  },
+  "analysis/Finite-Phase-Bound.md": {
+    "bytes": 2216,
+    "sha256": "17964f2f664488909ae71e28960db5ecd5ea9c854b6af22007e7a87d49aeb9d6"
   },
   "analysis/aperiodic_moments.py": {
     "bytes": 1800,
     "sha256": "a2bd326df878dd2e657956809645b158eaf1662064bd60e0ee319b12ffd9c740"
+  },
+  "analysis/finite_phase_bound.py": {
+    "bytes": 1327,
+    "sha256": "fc9b920f1a12e3b7b28bf6b4078491eade81d8929af41348d0cd226c54034d0b"
   },
   "analysis/phase_geometry.py": {
     "bytes": 2324,
