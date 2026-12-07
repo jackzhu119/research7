@@ -11,3 +11,5 @@
 The `examples/active_support/` directory contains a deterministic finite-field rank witness and a separate minor checker for the fixed synthetic frequency supports in its protocol. The compressed evidence contains their complete synthetic outputs. Both programs require NumPy.
 
 The `examples/spectral_leakage/` evidence bundle includes a fixed synthetic leakage experiment and an independent singular-value check. The inputs are generated from the archived random seeds. The Python sources require NumPy and SciPy.
+
+`analysis/phase_geometry.py` computes common-phase waveform derivatives, the Jacobian of local cross-moments, and maximum infinitesimal waveform speeds in a row-count SVD witness. At rank deficiency the witness can cover only part of the kernel. The module accepts arrays supplied by the caller and requires NumPy.
