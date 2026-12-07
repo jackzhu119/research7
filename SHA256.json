@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 2315,
-    "sha256": "4cb0dbecf9857ca5b00458fb102ea5662736397a6ff0abf81fb1938b728d5063"
+    "bytes": 2563,
+    "sha256": "de0d5aada4fbb0addbeeb1d96c558779f021e83ed8735586fccd162a29988e5a"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -42,6 +42,14 @@
   "examples/counterbalance_materials.py": {
     "bytes": 2884,
     "sha256": "49acb5abfe4e55a89649d97e77fa64199f72f6fab296bf3d769cd165cd462a31"
+  },
+  "examples/decimated_anchors/Anchor-Design.md": {
+    "bytes": 4106,
+    "sha256": "065f4eafdbf1465d1587421b068ce133e4741232d7338f0f291642cd0778aad6"
+  },
+  "examples/decimated_anchors/Decimated-Anchor-Design-Dec07.zip": {
+    "bytes": 98239,
+    "sha256": "d2d27c3b67800b378f80902edf53885a7493807fa84e86362d5c6f66c158a109"
   },
   "examples/exact_overlap/Exact-Overlapping-Rank-Dec07.zip": {
     "bytes": 28546,

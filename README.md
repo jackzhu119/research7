@@ -27,3 +27,8 @@ all four waveform pairs. The scripts require NumPy and SciPy.
 a structural rank bound and independently checked modular certificates
 for the synthetic finite ambiguity. The pilot and lifted certificates
 are both archived with their original frozen inputs.
+
+[Decimated anchors](examples/decimated_anchors/Anchor-Design.md) derives a
+sparse, graph-linked observation design with a Fourier alias condition.
+Its archived synthetic comparison includes an independently checked
+collinear-topography collision.
