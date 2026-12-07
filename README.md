@@ -22,3 +22,8 @@ numerical scope are documented in [Finite-Phase-Bound.md](analysis/Finite-Phase-
 describe a deterministic strict-band synthetic construction. The evidence
 bundle contains the frozen protocol, generators, an independent verifier and
 all four waveform pairs. The scripts require NumPy and SciPy.
+
+[Exact overlapping rank](examples/exact_overlap/Exact-Rank-Proof.md) gives
+a structural rank bound and independently checked modular certificates
+for the synthetic finite ambiguity. The pilot and lifted certificates
+are both archived with their original frozen inputs.
