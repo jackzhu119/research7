@@ -37,3 +37,7 @@ collinear-topography collision.
 uniform-anchor proof to a full spectrum with out-of-band energy. Its
 synthetic bundle contains the analytic cancellation examples, the generic
 bound routine and the synthetic portion of independent verification.
+
+[Counterbalance history audit](examples/counterbalance_history/Counterbalance-Interpretation.md)
+documents synthetic native-event replay and an analytic carryover counterexample
+for a randomized instruction AUROC contrast.

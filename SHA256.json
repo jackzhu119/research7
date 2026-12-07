@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 2850,
-    "sha256": "3d63c48b63887924c0d7468a5d4419aa3349c99f4e077b993661375f7bcf3d5b"
+    "bytes": 3074,
+    "sha256": "3bc1fd81d3ff51b0d51b84aee438d7dfe8e9ffe16d8cc842335c4892471ee5ce"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -46,6 +46,14 @@
   "examples/anchor_leakage/Leakage-Envelope.md": {
     "bytes": 2899,
     "sha256": "12bd60951a4cf8d8b4770e37b940cab87ae5ee32c7401da4578cdee65d12841c"
+  },
+  "examples/counterbalance_history/Counterbalance-History-Audit-Dec07.zip": {
+    "bytes": 12260,
+    "sha256": "60efb77c2bf95825361cbc99f8f5f9f4118d8d11de22addf74dbf18e8bc98393"
+  },
+  "examples/counterbalance_history/Counterbalance-Interpretation.md": {
+    "bytes": 4876,
+    "sha256": "b9c57f9cf199c04b9dbba39a0648466402f5dbf284f55371a693d60e30589e34"
   },
   "examples/counterbalance_materials.py": {
     "bytes": 2884,
