@@ -49,3 +49,7 @@ suffix and examples of preprocessing order that can cross the cutoff.
 [Native schema audit](examples/native_schema/Native-Schema-Audit.md)
 provides a metadata-only ZIP and MATLAB verifier with a standalone
 compressed synthetic fixture.
+
+[Software clock bookkeeping](examples/native_schema/Software-Clock-Contract.md)
+adds selective MATLAB timing decoding and two-origin consistency checks.
+CheckBlindTiming.py exercises the masked numeric path with a synthetic input.

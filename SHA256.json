@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 3460,
-    "sha256": "4dc6294fe36d6ee20e0b5d681c11872866d8d7cf73544a7c781ac8abfcecd0d3"
+    "bytes": 3692,
+    "sha256": "9e700c357bb9badcb7ae8a7bc5c675f31a15dc12568298e9028727fe533dfcad"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -79,6 +79,10 @@
     "bytes": 5052,
     "sha256": "5fd7c51d07a60154617c5ac6f7120ff40595d1257253be8988489950f3be15fd"
   },
+  "examples/native_schema/CheckBlindTiming.py": {
+    "bytes": 1128,
+    "sha256": "0862afee3cac6e0ba99486cd5e2ffa484ca081db708b5bf66ee2b6b86c9094ff"
+  },
   "examples/native_schema/CheckSyntheticSchema.py": {
     "bytes": 1130,
     "sha256": "e97cebcd7aec5c35665663f95656fc51b1c9c20ed61473c45249a7348fadd8d7"
@@ -86,6 +90,18 @@
   "examples/native_schema/Native-Schema-Audit.md": {
     "bytes": 949,
     "sha256": "5af78e097ffec79f53dd73bbe3a39e40c7bc00cdc8063f476eef3b85f0cf1c56"
+  },
+  "examples/native_schema/Software-Clock-Contract.md": {
+    "bytes": 1518,
+    "sha256": "d10cd042f2fa9a7be5256626a72e74f87c95012f4d8939a7d944902f1a5ea738"
+  },
+  "examples/native_schema/blind_mat_timing.py": {
+    "bytes": 3449,
+    "sha256": "06ca55c468a64fb1c23af49ef8127b518dd10ed532b7b1730bf83c6f375e964a"
+  },
+  "examples/native_schema/clock_geometry.py": {
+    "bytes": 2352,
+    "sha256": "983dc66b79753826766e0c63d9d6e1410c127b0c4ba403a3395829f0120007da"
   },
   "examples/native_schema/zip_range_mat_schema.py": {
     "bytes": 7561,
