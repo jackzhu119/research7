@@ -17,3 +17,8 @@ The `examples/spectral_leakage/` evidence bundle includes a fixed synthetic leak
 The finite phase bound is implemented in the standard-library module
 [finite_phase_bound.py](analysis/finite_phase_bound.py). The derivation and
 numerical scope are documented in [Finite-Phase-Bound.md](analysis/Finite-Phase-Bound.md).
+
+[Overlapping finite witnesses](examples/overlap_finite/Construction.md)
+describe a deterministic strict-band synthetic construction. The evidence
+bundle contains the frozen protocol, generators, an independent verifier and
+all four waveform pairs. The scripts require NumPy and SciPy.

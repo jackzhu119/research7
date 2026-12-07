@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 1759,
-    "sha256": "b88c439fef98879d2758f00ccdd46a9431b205ec775735dc5ad06d84127fcb41"
+    "bytes": 2045,
+    "sha256": "0b77ad251c15b2f95b7987e227ea10a1a8c251115a552d18e0a67e57dccae885"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -42,6 +42,14 @@
   "examples/counterbalance_materials.py": {
     "bytes": 2884,
     "sha256": "49acb5abfe4e55a89649d97e77fa64199f72f6fab296bf3d769cd165cd462a31"
+  },
+  "examples/overlap_finite/Construction.md": {
+    "bytes": 2005,
+    "sha256": "fa743c803d295b9867a0f0be83f5597a1421bc60e79f854ebe6d14f3786b6e79"
+  },
+  "examples/overlap_finite/Overlapping-Finite-Witness-Dec07.zip": {
+    "bytes": 204750,
+    "sha256": "ef5020b6a0ec936955ee7af24fec3588edb41f1b66ef2b8c53529f92a6791bad"
   },
   "examples/spectral_leakage/Spectral-Leakage-Evidence-Dec07.zip": {
     "bytes": 420414,
