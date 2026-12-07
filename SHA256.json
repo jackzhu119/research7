@@ -80,8 +80,8 @@
     "sha256": "5fd7c51d07a60154617c5ac6f7120ff40595d1257253be8988489950f3be15fd"
   },
   "examples/native_schema/CheckBlindTiming.py": {
-    "bytes": 1128,
-    "sha256": "0862afee3cac6e0ba99486cd5e2ffa484ca081db708b5bf66ee2b6b86c9094ff"
+    "bytes": 1137,
+    "sha256": "ca4d9ba9ce321aa72e57ac8e3b34dda1bcc79d92377b3161c205cfd00ee1da8a"
   },
   "examples/native_schema/CheckSyntheticSchema.py": {
     "bytes": 1130,
@@ -96,8 +96,8 @@
     "sha256": "d10cd042f2fa9a7be5256626a72e74f87c95012f4d8939a7d944902f1a5ea738"
   },
   "examples/native_schema/blind_mat_timing.py": {
-    "bytes": 3449,
-    "sha256": "06ca55c468a64fb1c23af49ef8127b518dd10ed532b7b1730bf83c6f375e964a"
+    "bytes": 3857,
+    "sha256": "31e600e2f866291ff491ddeda004b964265f4c132f7eceb636050873943965f9"
   },
   "examples/native_schema/clock_geometry.py": {
     "bytes": 2352,

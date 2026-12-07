@@ -9,6 +9,7 @@ import numpy as np
 from zip_range_mat_schema import small_element
 
 READ_VALUES = {"prompt_times", "prompt_start_time_marker", "running_time", "fs"}
+SCALAR_TYPES = {1:"b",2:"B",3:"h",4:"H",5:"i",6:"I",7:"f",9:"d",12:"q",13:"Q"}
 
 
 def real_double_region(payload, index):
@@ -46,13 +47,15 @@ def timing_payload(path):
             if field not in READ_VALUES:
                 f.seek(end)
                 continue
-            if field in retained or len(dims)!=8 or struct.unpack_from("<I",flags)[0]&0x0aff != 6:
+            attributes=struct.unpack_from("<I",flags)[0]
+            matlab_class=attributes&0xff
+            if field in retained or len(dims)!=8 or attributes&0x0a00 or matlab_class not in range(6,16):
                 raise ValueError("Alias or unsupported MATLAB layout")
             rows,cols=struct.unpack("<ii",dims)
-            offset,count=real_double_region(block,i)
-            if count!=8*rows*cols:
-                raise ValueError("Bad MATLAB numeric shape")
             if field=="prompt_times":
+                offset,count=real_double_region(block,i)
+                if count!=8*rows*cols or matlab_class!=6:
+                    raise ValueError("Bad MATLAB real-double timing shape")
                 if rows<3 or cols!=5:
                     raise ValueError("Unexpected timing shape")
                 # Do not unpack or emit payload[offset:offset + 8*rows].
@@ -69,7 +72,10 @@ def timing_payload(path):
             else:
                 if (rows,cols)!=(1,1):
                     raise ValueError("Expected scalar timing variable")
-                retained[field]=struct.unpack_from("<d",block,offset)[0]
+                storage,raw,_=small_element(block,i)
+                if storage not in SCALAR_TYPES:
+                    raise ValueError("Unsupported scalar storage")
+                retained[field]=float(struct.unpack("<"+SCALAR_TYPES[storage],raw)[0])
             f.seek(end)
     if set(retained)!=READ_VALUES:
         raise ValueError("Missing timing fields")

@@ -20,7 +20,7 @@ def main():
                     "prompt_times": matrix,
                     "prompt_start_time_marker": 70.0,
                     "running_time": 80.0,
-                    "Fs": 2048.0,
+                    "Fs": np.uint16(2048),
                     "EEG_data": np.full((rows + 1, 3), dummy),
                 }, do_compression=True)
                 terms = timing_payload(file)
