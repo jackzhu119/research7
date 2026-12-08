@@ -1,0 +1,24 @@
+{
+  "question": "Can the raw rewarded task-switching event ledger support a same-physical-probe, opposite-assigned-response mechanism control without changing the frozen Imagine–Retain or Nasrawi analyses?",
+  "release_doi":"10.5281/zenodo.13753036",
+  "article_doi":"10.1016/j.cortex.2024.08.004",
+  "license":"CC BY 4.0",
+  "scope":"Read official trigger workbook and original archive central directory, BrainVision headers and marker files only. No waveform, response outcomes, scored data, new sample definition or model fitting. Export aggregate condition coverage and named clock/control modalities.",
+  "raw_archive":{
+    "url":"https://zenodo.org/records/13753036/files/eeg_data_rewarded_task_switching.zip",
+    "bytes":55964418086,
+    "publisher_md5":"50da03472101eeabcfff199ee8a46aba"
+  },
+  "trigger_workbook":{
+    "url":"https://zenodo.org/records/13753036/files/readme_TriggerCoding.xlsx",
+    "bytes":11385,
+    "publisher_md5":"1f8e6c4317187723f3defb84139f6a96"
+  },
+  "checks":[
+    "Count native EEG header/event/waveform references by published stable key without downloading waveforms; hash and CRC check selected file members.",
+    "Decode design cells using all rows in the exact checksum-pinned trigger workbook. Record all stage and condition counts from the native event files, and compare across reward, task, cue variant and both physical probe features. Report unverified or ambiguous quantities instead of substituting labels.",
+    "Verify whether each included recording actually contains the same physical probe in both rules with opposite prescribed effector; note that the earlier rule cue differs.",
+    "Separate native sample intervals and acquisition channels from independently measured cue/keypress onset. Check header sampling and modality names. Report raw/event coverage independently of author cleaning decisions or performance."
+  ],
+  "decision":"This is a non-imagery design lead. Findings do not qualify the source for Imagine–Retain or allow scoring. If metadata controls are supported, any later score study must first freeze provenance, timing, and split-independent scientific predictions; the preceding rule-cue dependence must be addressed."
+}
