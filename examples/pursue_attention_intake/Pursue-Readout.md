@@ -1,0 +1,14 @@
+# PURSUE visual-search attention and report coverage
+
+The version 1.0.0 CC0 release records visual search with a cued target color, a target in the left or right hemifield, and a required top or bottom gap report. The event dictionary encodes all eight target states. This audit accessed the pinned Git metadata only. Each waveform entry is an annex reference and no waveform content was downloaded. [Data](https://doi.org/10.18112/openneuro.ds007137.v1.0.0) · [General task methods](https://doi.org/10.1016/j.neuroimage.2020.117465)
+
+- The participant register and EEG headers cover 294 recording labels. Three have no separate event table in this release. Their internal waveform metadata were outside scope.
+- Of 291 native event tables, 290 contain all eight target codes and one contains four. The 95,664 recognized events provide crossed target-hemifield and gap-report coverage in every recording prefix group. Prefixes are bookkeeping labels. The public README describes three collection sites. No one-to-one match between the prefix and named institution was assumed.
+- The 581 complete participant-by-color strata have all four hemifield-by-gap cells. Only 37 have exact empirical independence of the two factors. The largest observed absolute difference in top-report frequency between hemifields within these strata is 13/40 (32.5 percentage points). This is a design breakdown. Simple pooling would permit imbalances to inform a predictor. This audit established no new score estimator or exclusion rule.
+- The 294 sensor manifests report 29 EEG and three EOG channels at 500 Hz, including C3/Cz/C4 and named horizontal and vertical EOG. No named optical timing or EMG channel was found. For every task event, the sample number equals the rounded onset times 500. That agreement establishes the release's digital coordinates. The files do not independently measure light onset.
+
+The release supports a future test separating nominal selected hemifield from the required report attribute. Physical response-button and anatomical hand assignments have not been verified per recording. The generic setup guide permits experimenter assignment of the report buttons, while the released non-stimulus event codes distinguish correct and incorrect responses. Outcomes were not used. Head coordinates and synchronized ocular signal content also remain unaudited. This release has no randomized Imagine/Retain comparison and cannot fill a frozen trial denominator. [Setup guide](https://osf.io/bnkx2/)
+
+## Reproduction
+
+Run `python audit_pursue.py` to download Git metadata and verify selected blobs at the pinned release. Then run `python independently_count.py` to verify the counts, per-color imbalance and native number agreement with a separate byte parser and SQL. Both tools use Python's standard library.

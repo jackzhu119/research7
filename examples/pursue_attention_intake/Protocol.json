@@ -1,0 +1,23 @@
+{
+  "question":"Does the versioned PURSUE visual-search release genuinely cross selected target hemifield and required top/bottom gap report in native event rows, and which properties of the response and timing can the release support?",
+  "dataset":"10.18112/openneuro.ds007137.v1.0.0",
+  "version":"1.0.0",
+  "upstream_commit":"29044996d972d7d6fd5f7d8fa8b2cc16ea267784",
+  "repository":"OpenNeuroDatasets/ds007137",
+  "author_setup_guide":"https://osf.io/bnkx2/",
+  "source_scope":"Use only the versioned Git metadata archive. The .set entries are small annex symbolic links, never read or followed. Verify each consumed blob's exact Git digest. Read participant identifier column only, event stimulus codes and design timing, EEG/header channel manifests and dataset documentation. No correctness, observed behavior, demographics, waveforms or score data read.",
+  "factors":{
+    "target_color":["blue","pink"],
+    "selected_hemifield":["left","right"],
+    "required_gap_report":["top","bottom"],
+    "stimulus_codes":[111,112,121,122,211,212,221,222]
+  },
+  "metadata_checks":[
+    "Count participant IDs, native event tables, EEG references, sensor headers and unmatched identifiers without inferring native events from waveform pointers.",
+    "Verify the eight factors encoded in the authors' event dictionary and report eight-cell support, per-color left/right by top/bottom support, and exact equality or imbalance of the two factors from the actual event tables. Include all source records; no waveforms or response analyses.",
+    "Report anonymous recording-prefix summaries without equating identifier prefixes with a named site unless explicitly verified.",
+    "Report native sample rate, sensor support for C3/Cz/C4 and named ocular channels, any named hardware photodiode or movement channel, and the extent to which onset and sample columns agree.",
+    "Read what generic task methods and author setup guide establish about physical button mapping (no fixed anatomical hand inferred from top/bottom) and hardware timing. Treat lack of raw signal or independent clock evidence as an eligibility boundary."
+  ],
+  "decision":"Possible independent visual selection and report-attribute control. It cannot validate Imagine versus Retain, a particular actual response hand, or physical onset in the absence of source mapping and calibration. No score sample is defined."
+}
