@@ -1,0 +1,15 @@
+{
+  "study": "Peña 2025 score-blind native event linkage and design support",
+  "paper_doi": "10.1523/JNEUROSCI.1964-24.2025",
+  "data_doi": "10.18112/openneuro.ds005960.v1.0.0",
+  "openneuro_git_ref": "a4f8d3d96a1d73efba13416c27b7459d67661d03",
+  "osf_source_url": "https://osf.io/download/kgvfu/",
+  "osf_archive_sha256": "0ddae918febae64f7aff96b318b88e9aecb0e93dcffbe3d1a93f7e3a20633f51",
+  "eligibility": "All public INSTCOMP native events and all main behavioral runs. The published analysis roster is a separate exposure question. This audit reports coverage for every source recording.",
+  "join": "Project EEG events onto the 11 preregistered stimulus/fixation marker families with suffix 1 through 8. Assemble main behavioral rows by numeric run and native CSV row order. For each EEG compare its complete integer marker sequence against all 41 indexed behavioral identifiers, requiring a unique exact match. Count missing, extra, ambiguous, and disagreement rows as source coverage findings. Do not reassign trials or fill events.",
+  "timing": "Check EEG BIDS onset/sample consistency at 1000 Hz. For uniquely linked trials report marker interval disagreements and within-run offsets after anchoring the first linked marker. Calculate no physical flash-to-trigger or key-contact latency from software logs or digital markers alone.",
+  "design": "Compute prescribed regular-trial key from displayed mapping str4 and intended stimulus fulfillment Target, and verify against scheduled CorrectR. Report planned counts by attention and feature, each cue mapping, and fulfillment. Count exact designed visual/instruction states with both scheduled keys, using both item identities, display position/overlap fields, exact semantic instructed feature and task. Report pooled, within participant and within run descriptively without using behavioral performance.",
+  "excludes_from_readout": ["waveforms", "participant-identifying demographic fields", "observed response", "reaction time", "accuracy", "model scores", "original paper results"],
+  "decision_rule": "This audit may qualify a sample-linked source for a later sensory/response-key control among physically executed responses. A or L means prescribed key, whose mapping is explicitly displayed. This task contains no Imagine-versus-Retain and no tilt manipulation. Do not authorize any scoring or call this a motor-specific or imagined-hand contrast.",
+  "no_source_rows_publication": true
+}

@@ -1,0 +1,400 @@
+{
+  "all_behavior_design": {
+    "catch_rows": 2624,
+    "exact_visual_and_instruction_support": {
+      "pooled": {
+        "both_keys_strata": 354,
+        "rows_in_both_keys_strata": 728,
+        "unique_strata": 17640
+      },
+      "within_person": {
+        "both_keys_strata": 16,
+        "rows_in_both_keys_strata": 32,
+        "unique_strata": 18352
+      },
+      "within_run": {
+        "both_keys_strata": 0,
+        "rows_in_both_keys_strata": 0,
+        "unique_strata": 18368
+      }
+    },
+    "invalid_or_disagreeing_schedule_rows": [],
+    "regular_factorial_cells": [
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1180
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1132
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1148
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1132
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1150
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1156
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1154
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1132
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1110
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1160
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1160
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1162
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1146
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1150
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1140
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1156
+      }
+    ]
+  },
+  "behavior_count": 41,
+  "behavior_run_count": 656,
+  "behavior_signature_count": 41,
+  "behavior_trials": 20992,
+  "decoder_scoring_run": false,
+  "independently_reconciled_coverage": {
+    "all_event_file_content_hashes_agree": 41,
+    "exact_contiguous_trial_coverage": 20528,
+    "full_trials": 19968,
+    "input_sha256": {
+      "Coverage.json": "0c1564981a91d42cb648d8fc4862a36a257c49f954cbf65dcfd3d61a11e9fcee",
+      "Crosscheck-Protocol.json": "e8a717f173ebbec94f782056f420a1dc286b210eb01198b9ead9236474d50b57",
+      "independent_report.json": "e027dba7757d71fb7b8f4a10bd12e537bf72636a95eac1a01d48dda6177fa460"
+    },
+    "separate_marker_implementations": [
+      11,
+      5
+    ],
+    "total_behavior_trials": 20992,
+    "uncovered_trials": 464
+  },
+  "native_count": 41,
+  "native_marker_timing": {
+    "after_first_marker_per_run": {
+      "max_ms": 40.180215,
+      "median_ms": 1.983082,
+      "n": 219648
+    },
+    "bids_onset_sample_disagreement": {
+      "max_ms": 0.0,
+      "median_ms": 0.0,
+      "n": 225808
+    },
+    "since_first_instruction": {
+      "ISI_Inst_1": {
+        "max_ms": 6.041872,
+        "median_ms": 0.26445,
+        "n": 19968
+      },
+      "ISI_Inst_2": {
+        "max_ms": 12.2662,
+        "median_ms": 0.203563,
+        "n": 19968
+      },
+      "ISI_Inst_3": {
+        "max_ms": 6.392432,
+        "median_ms": 0.380404,
+        "n": 19968
+      },
+      "ISI_Inst_4": {
+        "max_ms": 6.77733,
+        "median_ms": 0.54091,
+        "n": 19968
+      },
+      "Inst_2": {
+        "max_ms": 35.1599,
+        "median_ms": 0.164025,
+        "n": 19968
+      },
+      "Inst_3": {
+        "max_ms": 15.1377,
+        "median_ms": 0.34457,
+        "n": 19968
+      },
+      "Inst_4": {
+        "max_ms": 37.536964,
+        "median_ms": 0.513545,
+        "n": 19968
+      },
+      "Probe": {
+        "max_ms": 2.54757,
+        "median_ms": 0.4718,
+        "n": 19968
+      },
+      "Probe_Fix": {
+        "max_ms": 3.653247,
+        "median_ms": 0.5052,
+        "n": 19968
+      },
+      "cti": {
+        "max_ms": 2.762335,
+        "median_ms": 0.683255,
+        "n": 19968
+      }
+    }
+  },
+  "observed_response_fields_read": false,
+  "openneuro_ref": "a4f8d3d96a1d73efba13416c27b7459d67661d03",
+  "openneuro_tree_sha256": "cd587ab1bb04e7c2ba27e911f1c91a13fbebae3a8737bcce5dde2b6e1584b8b2",
+  "osf_archive_sha256": "0ddae918febae64f7aff96b318b88e9aecb0e93dcffbe3d1a93f7e3a20633f51",
+  "partial_trial_counts_after_exact_contiguous_match": [
+    96,
+    464
+  ],
+  "unique_cross_source_full_links": 39,
+  "uniquely_linked_behavior_design": {
+    "catch_rows": 2496,
+    "exact_visual_and_instruction_support": {
+      "pooled": {
+        "both_keys_strata": 310,
+        "rows_in_both_keys_strata": 640,
+        "unique_strata": 16818
+      },
+      "within_person": {
+        "both_keys_strata": 16,
+        "rows_in_both_keys_strata": 32,
+        "unique_strata": 17456
+      },
+      "within_run": {
+        "both_keys_strata": 0,
+        "rows_in_both_keys_strata": 0,
+        "unique_strata": 17472
+      }
+    },
+    "invalid_or_disagreeing_schedule_rows": [],
+    "regular_factorial_cells": [
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1126
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1072
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1092
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1078
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1092
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1102
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1096
+      },
+      {
+        "attention": "INT",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1078
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1058
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1102
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1102
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "C",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1106
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "L",
+        "rows": 1092
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "A",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "A",
+        "rows": 1092
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 0,
+        "prescribed_key": "A",
+        "rows": 1084
+      },
+      {
+        "attention": "SEL",
+        "displayed_key": "L",
+        "feature": "S",
+        "fulfillment": 1,
+        "prescribed_key": "L",
+        "rows": 1100
+      }
+    ]
+  },
+  "waveforms_read": false
+}
