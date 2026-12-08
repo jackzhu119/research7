@@ -1,0 +1,22 @@
+{
+  "question": "Does the public AO-BCI release contain an independently assigned imagination-versus-retention condition with hand-side and stimulus timing suitable for the frozen Counterbalance V2 contrast?",
+  "competing_explanations": ["task-driven denotes a separate instruction assignment", "task-driven describes the movement type within a single AO+MI instruction"],
+  "dataset_doi": "10.6084/m9.figshare.33173546.v4",
+  "metadata_url": "https://api.figshare.com/v2/articles/33173546/versions/4",
+  "scope": "BIDS sidecars, aggregate design counts from the complete released event archive, and released acquisition code only. No subject demographics, raw EEG, model weights, model scores, or analyses of participant performance.",
+  "files": {
+    "dataset_description.json": ["f025b499287200df96159400bd9622bd", 290],
+    "task-motor-imagery_events.json": ["5aeb0e75c33f877aa5bafe1971851733", 734],
+    "task-motor-imagery_channels.tsv": ["23cfb4c634426a23d00def904a9e40d9", 727],
+    "task-motor-imagery_eeg.json": ["dee7483f33df812f2b6746692c3d398b", 643],
+    "code.zip": ["9e1ce3b20ebe6f3ae1ea2b89dc5601e5", 25130],
+    "soucedata_events.zip": ["e2d1bc25c0f11a550e061d2dfff488dc", 198938]
+  },
+  "checks": [
+    "Enumerate trial stages and condition fields from the actual event table schema and tabulate observed codes across the entire supplied event archive.",
+    "Look for distinct instruction assignment, left/right target hand, cue mapping, prior movement, hardware onset, and ancillary modality evidence in the sidecars and acquisition code.",
+    "Distinguish absence in the audited files from absence in all possible original recordings and only infer hardware timing from a recorded independent channel or primary documentation.",
+    "Assess redistribution permission and record aggregate exposure by exact version."
+  ],
+  "decision": "Keep V2 and Nasrawi locked. If any key design variables cannot be verified, retain this release only as an intake exclusion. If all variables are verified, review identity, licence and exposure before a separate scientific protocol. No scoring in either case."
+}
