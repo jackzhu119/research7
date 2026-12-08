@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 3692,
-    "sha256": "9e700c357bb9badcb7ae8a7bc5c675f31a15dc12568298e9028727fe533dfcad"
+    "bytes": 3891,
+    "sha256": "9f03b396ebf2308c8982bd3550f99d9ad50fef857a5e690b186c667e7038114d"
   },
   "analysis/Finite-Phase-Bound.md": {
     "bytes": 2216,
@@ -66,6 +66,14 @@
   "examples/decimated_anchors/Decimated-Anchor-Design-Dec07.zip": {
     "bytes": 98239,
     "sha256": "d2d27c3b67800b378f80902edf53885a7493807fa84e86362d5c6f66c158a109"
+  },
+  "examples/effector_reveal/Effector-Reveal-Contract.md": {
+    "bytes": 3578,
+    "sha256": "8d7ca1995c6d6116795fa610719760ac408ef095a39773384745d2297d56da91"
+  },
+  "examples/effector_reveal/Effector-Reveal-Design-Dec08.zip": {
+    "bytes": 9856,
+    "sha256": "de1ec25bf8719d72a8fb98b28c832005454320ae634a417a0be7e403e52d719c"
   },
   "examples/exact_overlap/Exact-Overlapping-Rank-Dec07.zip": {
     "bytes": 28546,

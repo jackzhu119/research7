@@ -53,3 +53,7 @@ compressed synthetic fixture.
 [Software clock bookkeeping](examples/native_schema/Software-Clock-Contract.md)
 adds selective MATLAB timing decoding and two-origin consistency checks.
 CheckBlindTiming.py exercises the masked numeric path with a synthetic input.
+
+[Report-hand reveal](examples/effector_reveal/Effector-Reveal-Contract.md)
+covers a prospective response-preparation control with exact factorial
+coverage and repeatable synthetic chronology tests.
