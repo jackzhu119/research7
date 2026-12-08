@@ -1,0 +1,62 @@
+{
+  "question": "Does Liu–van Ede Experiment 2b actually cross memorized target and external selection/report directions at trial level with traceable simultaneous EyeLink and BioSemi recording identities?",
+  "release_doi": "10.5281/zenodo.17209362",
+  "article_doi": "10.1126/sciadv.adx8191",
+  "license": "CC BY 4.0",
+  "raw_archive": {
+    "url": "https://zenodo.org/records/17209362/files/exp2b_shape_eeg.zip",
+    "bytes": 28122329468,
+    "publisher_md5": "56b4579c1c4460e3ad7454b41b871355"
+  },
+  "sources": {
+    "author_eeg_processing": {
+      "url": "https://osf.io/download/ft3hd/",
+      "sha256": "18a031d345d7568d5188534dca96e3d1795cf684e512335f6e853f106493cc7a"
+    },
+    "author_behavior_processing": {
+      "url": "https://osf.io/download/8pwdr/",
+      "sha256": "aeface7425936ca795062654f01d71dd3383b71f0afcd822effaa994cb156e55"
+    }
+  },
+  "fixed_roster": {
+    "behavior_tables": 25,
+    "eyelink_members": 25,
+    "biosemi_headers": 72,
+    "documented_eeg_failure": "08"
+  },
+  "native_design_vocab": {
+    "directions": [
+      "top",
+      "bot",
+      "left",
+      "right"
+    ],
+    "behavior_columns": [
+      "tar_encodLoc",
+      "tar_probeLoc",
+      "basic_trig",
+      "prac",
+      "trialID",
+      "blockID",
+      "sessionID"
+    ],
+    "encoding_trigger_range": [
+      1,
+      16
+    ],
+    "cue_and_search_trigger_range": [
+      51,
+      66
+    ],
+    "condition_key": "4*(external_index_zero_based)+internal_index_zero_based+1",
+    "eye_messages": "MSG timestamp trig<integer>"
+  },
+  "scope": "Read entire behavioral design columns and MSG trigger messages from all non-resource-fork ASC files. Stream up to the registered 1,049,087,000 compressed eye bytes with member CRC checks. Discard analog gaze samples, behavioral response/accuracy/RT, names and trial-level values outside design. Read header-only prefixes of all BDF files; no BDF signal decoding or Status trace processing. Preserve charged bytes and verified digest, no entire EEG ZIP. No scoring or new model. Report the author-flagged practice rows and experimental rows separately, preserving both in the audit. Eye messages outside codes 1–16 and 51–66 are not used.",
+  "checks": [
+    "Compare exact participant identities across the three source groups and physical recording headers, with the documented EEG dropout retained separately. Independently verify BDF declared Status channel and clock, without claiming the header verifies its per-trial events.",
+    "Count one trial per valid behavior row using paired design directions only. Report all blank/non-task rows and per-record 16-cell support. For each EyeLink file count both trigger vocabularies, track mismatched order and paired encoding-to-search intervals, check alignment to behavior condition sequence and independently recount from a sealed marker-only evidence table.",
+    "No inferences about actual key or hand, physical onset, optical versus log latency, or exact EEG/EyeLink event alignment from shared codes alone. Treat target side during search as coupled to required report direction."
+  ],
+  "decision": "An event-only mechanism contrast can separate internal remembered location from external search/report direction. This is independent of the original Imagine–Retain and Nasrawi protocols. A real analysis requires additionally verified EEG Status pulses, acquisition timing, design and cohort independence, and new preregistration.",
+  "format_confirmation": "Behavior members have a .csv suffix and tab-separated columns. Header checks found declared design fields basic_trig, prac, trialID, blockID and sessionID; parse these along with only the two target positions."
+}
