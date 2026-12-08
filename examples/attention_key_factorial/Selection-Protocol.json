@@ -1,0 +1,12 @@
+{
+  "question":"Under independently late-randomized keys and a common pre-window score law, how large can apparent post-selection AUROC be at fixed right/left retention rates?",
+  "scope":"Exact mathematical and synthetic checks only. Do not choose a retention threshold, reject trials, or modify any participant denominator.",
+  "parent_output_sha256":"979b7ccf7f424dcc96c60bb1c32aa80cdf7e16e6561f0736fcbe36daa1554dd2",
+  "null":"Pre-window score and future key are independent prior to post-window selection. Selection may depend jointly on score and assigned key. Retention rates r_R and r_L are positive probabilities.",
+  "claim":"The sharp upper bound on selected population AUROC is 1 - max(0,r_R+r_L-1)^2/(2*r_R*r_L). It is attainable for continuous pre-score distributions by retaining only the top r_R and bottom r_L score regions, respectively.",
+  "independent_checks":[
+    "Recover the early 16-cell contingency from independent source factor enumeration and enumerate late keys over a fixed pre-history.",
+    "Enumerate all nonempty retained-subset pairs of uniform ordered score grids of size 6 and 7. Use exact half-ties and check every retention class maximum against the formula.",
+    "Report 100%, 95%, 90%, 80%, 50% equal retention and two unequal retention examples as sensitivity demonstrations, not estimates or decision thresholds."
+  ]
+}

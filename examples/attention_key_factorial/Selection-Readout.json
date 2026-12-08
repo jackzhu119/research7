@@ -1,0 +1,67 @@
+{
+  "exact_score_grid_verification": [
+    {
+      "retention_classes": 36,
+      "scores": 6,
+      "subset_pairs": 3969
+    },
+    {
+      "retention_classes": 49,
+      "scores": 7,
+      "subset_pairs": 16129
+    }
+  ],
+  "independence_checks": {
+    "binary_selection_counterexample_auc": "3/4",
+    "current_cue_cells": 192,
+    "full_context_cells": 384,
+    "independent_schedule_rows": 384,
+    "late_fixed_histories": 64
+  },
+  "parent_sha256": "979b7ccf7f424dcc96c60bb1c32aa80cdf7e16e6561f0736fcbe36daa1554dd2",
+  "participant_data_used": false,
+  "sensitivity_examples": [
+    {
+      "retention_left_pct": 100,
+      "retention_right_pct": 100,
+      "sharp_auc_decimal": 0.5,
+      "sharp_auc_fraction": "1/2"
+    },
+    {
+      "retention_left_pct": 95,
+      "retention_right_pct": 95,
+      "sharp_auc_decimal": 0.5512465373961218,
+      "sharp_auc_fraction": "199/361"
+    },
+    {
+      "retention_left_pct": 90,
+      "retention_right_pct": 90,
+      "sharp_auc_decimal": 0.6049382716049383,
+      "sharp_auc_fraction": "49/81"
+    },
+    {
+      "retention_left_pct": 80,
+      "retention_right_pct": 80,
+      "sharp_auc_decimal": 0.71875,
+      "sharp_auc_fraction": "23/32"
+    },
+    {
+      "retention_left_pct": 50,
+      "retention_right_pct": 50,
+      "sharp_auc_decimal": 1.0,
+      "sharp_auc_fraction": "1"
+    },
+    {
+      "retention_left_pct": 90,
+      "retention_right_pct": 80,
+      "sharp_auc_decimal": 0.6597222222222222,
+      "sharp_auc_fraction": "95/144"
+    },
+    {
+      "retention_left_pct": 100,
+      "retention_right_pct": 90,
+      "sharp_auc_decimal": 0.55,
+      "sharp_auc_fraction": "11/20"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "early": {
+    "case_counts": {
+      "context_oracle_auc_checks": 48,
+      "current_symbol_nuisance_auc_checks": 12288
+    },
+    "current_and_context_symbol_cells_by_key_state_count": {
+      "1": 384
+    },
+    "current_symbol_cells_by_key_state_count": {
+      "2": 192
+    },
+    "current_symbol_nuisance_auc_exact": "1/2",
+    "design_rows_across_all_probe_definitions": 384,
+    "exact_physical_probes": 24,
+    "observable_context_parity_oracle_auc_exact": "1",
+    "ordered_equal_horizontal_positions": 6,
+    "physical_feature_sets_per_positions": 4,
+    "rows_required_per_fixed_probe_for_full_current_symbol_cross": 16,
+    "tested_current_symbol_score_assignments_per_probe_rule": 256
+  },
+  "late": {
+    "balanced_fixed_pre_histories": 64,
+    "fair_late_key_cases": 128,
+    "full_auc_exact": "1/2",
+    "kept_counts_by_key": {
+      "0": 4,
+      "1": 4
+    },
+    "kept_counts_by_pre_score": {
+      "0": 4,
+      "1": 4
+    },
+    "selected_auc_exact": "3/4",
+    "selected_n": 8,
+    "selected_out_of": 16
+  },
+  "participant_data_or_frozen_scores_used": false
+}

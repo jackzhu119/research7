@@ -1,0 +1,25 @@
+{
+  "question":"Can a prospective color-versus-tilt attention experiment independently manipulate a prescribed response key at fixed physical probe, selected feature and current visible rule/mapping cues, and what alternative explanations remain?",
+  "scope":"New prospective design and exact synthetic checks only. No participant collection, waveform, model scores, fitted decoder or changes to either frozen EEG endpoint.",
+  "context":"Previous Arnau event-only design audit found 23 participants with nominal equal-horizontal coverage but only one fully bidirectional stratum when exact ordered positions and other conditions were fixed.",
+  "anchor":{
+    "arnau_equal_horizontal_receipt_sha256":"93229c6760e88888b7e1090388b91390b4d3b09ba82e8e83f97dc341f9d92d20",
+    "arnau_equal_horizontal_independent_sha256":"406c0ed6781d13acf5a7ace3bee2c8d1c3cd444022510c05cb0b1e29ec6e6ee3",
+    "arnau_acquisition_source":"https://osf.io/zktd7/"
+  },
+  "factors":{
+    "display":"All four binary color and tilt combinations at each of six nominal equal-horizontal ordered Gabor positions on a radius-3-degree ring. Fixed display duration in any later implementation, independent of keypress.",
+    "semantic_rule":"R=0 attend color, R=1 attend tilt. Select the corresponding probe bit F_R.",
+    "semantic_response_key":"K=0 left key, K=1 right key. Mapping M=K XOR F_R.",
+    "physical_symbols":"A=R XOR U, B=M XOR V. U and V are counterbalanced context codebooks, selected and learned before the current trial. Both context bits are observable. Current A and B are separate cues.",
+    "early_design":"For the exact support construction enumerate all (A,B,R,K) tuples at each fixed display P. Within each R and probe compare K at each physical symbol pair, only across the corresponding U,V contexts.",
+    "late_control":"Use independent unquotaed Bernoulli mapping after the pre-reveal signal and its validity are sealed. It cannot be inferred from allocation order. This is a separate prospective negative control, not a fixed cell quota added to the early comparison."
+  },
+  "fixed_checks":[
+    "Exact direct enumeration at fixed display. Verify full sixteen-cell support of (A,B,R,K), both keys in each (A,B,R) cell, and absence of both keys when conditioning additionally on the known context U,V. Prove why an arbitrary joint current-symbol nuisance cancels after conditioned comparison and why a context-dependent decoder can still recover key perfectly.",
+    "Independently derive the design from source factors R,M,U,V and enumerate expected support, distinct attention locations and the prescribed key parity. Verify exactly 0.5 tie-aware AUROC for a nuisance-only score depending on the visible current symbols, and 1.0 for a synthetic B,V,F_R parity oracle. No model training.",
+    "Verify exact late-reveal conditional balance for any fixed early history in the enumerated design. Give a finite causal counterexample where selection on a future variable makes apparent key prediction possible. Keep existing Counterbalance V2 and all participant denominators untouched.",
+    "Count the 16 rows per exact physical probe and show the lower bound is for full support, not inferential precision. Document the geometry and display-timing assumptions, rules for live acquisition, verification of fixed display and post-window response, analog ocular and muscle channels and potential confound pathways."
+  ],
+  "decision":"No biological or generalized performance claim from this design. A later real experiment needs independent data, ethics and consent as applicable, hardware calibration, and its own frozen scoring protocol."
+}
