@@ -1,0 +1,19 @@
+{
+  "question": "Can the author-released cleaned design rows be traced by the author's global trial key and condition to original chronological BrainVision cue/probe markers, without substituting mismatched recordings or using outcomes?",
+  "prior_native_audit_sha256": "4da7c7195129fc0650698f173bf8d903480025f563c3720ae387495d239d7b4f",
+  "prior_position_audit_sha256": "2ce5a8ef0f29e34fe3e61b2b5201d75e060e8b4cf72334027e93c5e9657380c3",
+  "prior_position_protocol_sha256":"475818c10fe825cee00e413324651c4fb094a2b115c7a06d5330dd2ae262fef9",
+  "release_doi":"10.5281/zenodo.13753036",
+  "publication_doi":"10.1016/j.cortex.2024.08.004",
+  "cleaned_provider":"https://osf.io/ndgst/",
+  "author_source_commit":"5a74bc1bed00547ee4a5b33cbe513692baa3c498",
+  "local_dependency":"Sibling arnau-native-intake-20261208 directory containing the sealed source caches and published input manifest. Rebuild from pinned public intake code if unavailable before running.",
+  "scope":"All exact label overlaps and both one-sided release labels, score-blind. Read BrainVision Stimulus indices and the author-documented design columns (1–8, 13, 19 and 20) of cleaned trialinfo. No EEG waveforms, recorded presses or behavioral outcomes are read. Keep row count and divergences, no scoring roster is created.",
+  "rules":[
+    "Recreate the author global trial ordinal from every S040–S072 cue beginning at the source start or documented restart. An S040 row advances the ordinal but is zerocoded and cannot map to a retained trial. S120–S130 records block number without resetting the trial ordinal.",
+    "Apply only the documented missing first block-1 context for VP13 as a logical S121 before existing trials, preserving native timing. Apply only the documented VP30 skip up to the second S121, independently checking both native marker position and stimulus-stream ordinal against the author's stated event 36. Do not change any other keys, infer missing trials or select a result-dependent subset.",
+    "Use participant label, author block and global trial number as key. Validate the workbook-derived reward/task/cue family, target and distractor features, prescribed key and matching S080+condition probe. Preserve all divergent rows as failed crosswalk or unverified causes.",
+    "Report total raw, clean and shared labels; all cleaned rows; shared-label clean rows; exact design joins; unmatched rows; known source repairs; and raw cue-to-probe marker intervals. Count same-block matched design configurations with opposite prescribed keys only as provenance coverage, including presence before and after requiring the crosswalk.",
+    "No digital marker shall be presented as measured display onset. Physical key channel names do not prove anatomical hand. Timing window and the earlier rule cue causal ambiguity are unresolved regardless of linkage."
+  ]
+}
