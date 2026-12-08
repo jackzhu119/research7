@@ -1,0 +1,25 @@
+{
+  "question":"Among the already verified same-person, same-block and same-probe configurations, how much design support remains when the alternative rule changes prescribed key while holding the horizontal coordinate of the selected stimulus fixed? Within identical ordered positions, are both directions of key reversal represented?",
+  "prerequisites":{
+    "crosswalk_raw_sha256":"2e22464c46d0b5236a0c6c9fd573899c9648fa6b6b4b25ea28f034a98b29393d",
+    "crosswalk_independent_sha256":"482b6f08ffb64bec6fc511f82184db708e74e4094554ee811b00b1e201c53f53",
+    "cleaned_protocol_sha256":"475818c10fe825cee00e413324651c4fb094a2b115c7a06d5330dd2ae262fef9",
+    "experiment_zip_sha256":"5e07fb2a232eabbac6a03e47bedfff106d67dc7c4801210621c649ee931e2832",
+    "display_source_sha256":"47b761cb4269ccb0c001ee9abc6ecefab577e69381a145323cc9b4e7de32f36a"
+  },
+  "source_doi":"10.5281/zenodo.13753036",
+  "acquisition_code_url":"https://osf.io/download/zktd7/",
+  "display_rule":"In experiment/ablauf.pas the j-th center is (r cos(j pi/4), -r sin(j pi/4)), r=3 degrees, with different locations for color and tilt. Nominal horizontal coordinates match for unordered pairs {1,7},{3,5},{2,6}. Coordinates are not gaze and do not assert pixel equality.",
+  "position_horizontal_order":{"1":1,"2":0,"3":-1,"4":-2,"5":-1,"6":0,"7":1,"8":2},
+  "position_equal_horizontal_pairs":[[1,7],[3,5],[2,6]],
+  "Scope":"Only the 25 already exact-label-linked records and their previously SHA-pinned design fields. The 843 previously verified configurations remain the coverage denominator. No scores, observed keypresses, accuracy or neural/ocular/muscle traces. No updated sample size for effect estimation.",
+  "group":"participant, block, reward, cue family, ordered color position, ordered tilt position, nominal color level, nominal tilt level. Count the group once if both rule states appear with opposite prescribed keys.",
+  "partition":[
+    "same horizontal coordinate including centerline",
+    "distinct horizontal coordinate, same non-midline hemifield",
+    "opposite hemifields",
+    "one midline and one non-midline"
+  ],
+  "identification_guard":"Next omit physical-feature levels only from the stratum key, preserving all other fields including exact ordered position pair. Count strata with both directions of prescribed key reversal across realizable physical-feature configurations. This offers a contrast against additive rule and selected-position effects. Interactions of rule with features or spatial selection, vertical shifts, actual timing and gaze remain possible.",
+  "decision":"Evidence is finite design support only. Do not score on these cells or reuse the original main denominators. Report all geometry classes and both reversal directions, even if one has no support. Unknown anatomical hand and optical onset remain explicit."
+}
