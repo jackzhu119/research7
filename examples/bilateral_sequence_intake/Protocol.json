@@ -1,0 +1,199 @@
+{
+  "question": "Does the released sequential movement EEG provide a genuine design contrast of instructed imagery versus a matched active retention of a separately assigned left/right target, and which timing claims can its native markers support?",
+  "dataset": "10.17026/dans-xvr-ngsj",
+  "paper": "10.1007/s00221-016-4794-2",
+  "version": "2.0",
+  "metadata_url": "https://phys-techsciences.datastations.nl/api/datasets/:persistentId/?persistentId=doi:10.17026/dans-xvr-ngsj",
+  "metadata_sha256_at_freeze": "932b22a1549261d430cf6053d72b36a6fb4f6b39b3fd22a4ac883d7834d2fb23",
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "file_id": 85497,
+      "kind": ".vmrk",
+      "bytes": 165068,
+      "sha1": "1a3ad90bd30fac44c5c366225e0216305663353c"
+    },
+    {
+      "file_id": 85498,
+      "kind": ".vmrk",
+      "bytes": 167315,
+      "sha1": "e285842391e3150d2b7a9609c2b128c38d9e2143"
+    },
+    {
+      "file_id": 85499,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "99341efaf4916be04311bed198274686da69829d"
+    },
+    {
+      "file_id": 85501,
+      "kind": ".vmrk",
+      "bytes": 166295,
+      "sha1": "f1b6fd5490b65cf72fcba1a2e977b6558538cfa5"
+    },
+    {
+      "file_id": 85502,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "ff5f47f3c67b01438f34a16673293af5f18d0de9"
+    },
+    {
+      "file_id": 85504,
+      "kind": ".vhdr",
+      "bytes": 22929,
+      "sha1": "e4f3ee8f572ced26782259ea877c2fe3ed9ef274"
+    },
+    {
+      "file_id": 85506,
+      "kind": ".vmrk",
+      "bytes": 164958,
+      "sha1": "e02f749dc17677363ec78316755b6fdeb80dd8c9"
+    },
+    {
+      "file_id": 85507,
+      "kind": ".vmrk",
+      "bytes": 166825,
+      "sha1": "609a890a8376d49a18aeca908cd1f5e6c14ecdb3"
+    },
+    {
+      "file_id": 85508,
+      "kind": ".vhdr",
+      "bytes": 22918,
+      "sha1": "99aeb481ac3968139fe276919df8959830a4798b"
+    },
+    {
+      "file_id": 85510,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "a2c790f6aad21225c79eff7d387a2ee8c803f4df"
+    },
+    {
+      "file_id": 85511,
+      "kind": ".vmrk",
+      "bytes": 164055,
+      "sha1": "9b10e6560cf09df98213cc1f639f552d8a0584be"
+    },
+    {
+      "file_id": 85512,
+      "kind": ".vmrk",
+      "bytes": 163878,
+      "sha1": "d743e707a03b00b212d8aa87dc627802bcc60795"
+    },
+    {
+      "file_id": 85514,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "7e974aae61e05d772ac36c109aa45f3792f1d0c8"
+    },
+    {
+      "file_id": 85516,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "5b9ebeb5a38ba99bd9c28f791cd913732d59c4c6"
+    },
+    {
+      "file_id": 85517,
+      "kind": ".vmrk",
+      "bytes": 167545,
+      "sha1": "6b04c88676c1ff34edbd6da33f17cc85225356c5"
+    },
+    {
+      "file_id": 85518,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "a5ca3f475f7ae6482f04819bb180aaaf80bb1ba4"
+    },
+    {
+      "file_id": 85519,
+      "kind": ".vmrk",
+      "bytes": 165642,
+      "sha1": "4afaab60a2cc516ab1b4ee10adbb0ecacb3899e5"
+    },
+    {
+      "file_id": 85521,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "2ce1f30149ee9a93bdc8d237d9330ceea1065cd8"
+    },
+    {
+      "file_id": 85523,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "2705835b4f3908e0c77e18bad6bdf6e590746785"
+    },
+    {
+      "file_id": 85525,
+      "kind": ".vmrk",
+      "bytes": 164177,
+      "sha1": "d992e1f9daf0bcb6527f39200db45e53ba277f3f"
+    },
+    {
+      "file_id": 85526,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "e9dbad901e9a229a71d69addf7375b8edd0363c9"
+    },
+    {
+      "file_id": 85530,
+      "kind": ".vmrk",
+      "bytes": 167244,
+      "sha1": "e5202c1ae7f709603348917764001a0548352746"
+    },
+    {
+      "file_id": 85532,
+      "kind": ".vmrk",
+      "bytes": 164614,
+      "sha1": "0e6d63d4a26c68a7e45cc9d0f0bd55c35d6d3a0a"
+    },
+    {
+      "file_id": 85534,
+      "kind": ".vmrk",
+      "bytes": 167044,
+      "sha1": "aae9067f11b1e560e61013a342d3119e6b93ea29"
+    },
+    {
+      "file_id": 85535,
+      "kind": ".vmrk",
+      "bytes": 164670,
+      "sha1": "23400a2f32dc96bf63ae043bdba81be96e76470e"
+    },
+    {
+      "file_id": 85536,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "b5eec3ef9896bc5395d82b53e84efd019f574428"
+    },
+    {
+      "file_id": 85537,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "259f2ae368c9190eb0e5b5b561ec52e242dbd4ed"
+    },
+    {
+      "file_id": 85539,
+      "kind": ".vhdr",
+      "bytes": 22895,
+      "sha1": "768f0397b1842c5ead17d808e59fac7a1cf5606b"
+    },
+    {
+      "file_id": 85545,
+      "kind": ".pdf",
+      "bytes": 393275,
+      "sha1": "f5b3f5874d2c6e5575fabfab6f5471966c84077b"
+    },
+    {
+      "file_id": 85672,
+      "kind": ".pdf",
+      "bytes": 242187,
+      "sha1": "67900cb957c6fabb285fc92bbf72cd668b4324cd"
+    }
+  ],
+  "read_scope": "Two official data manuals, plus all released BrainVision headers and marker files. Read header structure, all stimulus categories and their sample positions at the aggregate level. Omit responses, artifact scores, individual marker rows and filenames from exported results. No waveform bytes, participant-level results, scoring, or model weights.",
+  "fixed_checks": [
+    "All header-marker pairs, native sampling rate, montage with EOG or EMG evidence and named timing channels.",
+    "Stimulus-code dictionary, trial-stage presence, conditions, target hand or fingers, how operation is instructed and actual trigger source.",
+    "Number originally recruited and released, and whether the release selection affects independence.",
+    "Match of covert retention, target hand, the visual or auditory cues, prior actual movement and response expectations to the frozen design."
+  ],
+  "decision": "If released data do not establish independently assigned target hand and matched retention or calibrated native cue timing, do not score the frozen test or use this as a substitute. A distinct secondary contrast needs its own scientific basis and a later, separate protocol."
+}
