@@ -1,0 +1,18 @@
+{
+  "question": "Can the published Dresden Simon-NoGo event ledger support a prescoring test of screen-side versus letter-associated hand, with all eight states observed and native acquisition timing traceable?",
+  "doi": "10.25532/OPARA-642",
+  "paper_doi": "10.1038/s42003-025-07974-4",
+  "scope": "Check the archive and the native EEG header and stimulus marker files, the behavioral log event codes, and the published script. Export aggregate design counts, sample clock geometry, hashes, and explicit codebook or linkage gaps. Do not fetch waveform or NfL files, read performance or trial decisions, or score any EEG.",
+  "sources": {
+    "behavior": ["92a7a7b0-777a-4d35-a984-7abbc43e4eb3", 1160977, "013d0955ffb9d25223af3855e8a69ca5"],
+    "preprocessed_eeg_zip": ["63ef50a7-d090-4458-ac7f-6a3935f04cd2", 5609495080, "825ce9c695cc27e4b0f186fb4f1e4f33"],
+    "author_code": ["3853f52d-c76e-454e-a633-db83448bd8e8", 53892, "4397888c19f460398fb5985f58ccc0ef"]
+  },
+  "frozen_checks": [
+    "Match participant keys across all native headers, native marker files and behavior filenames. Keep all originals in the ledger and report v2, v3 and missing counts separately. Apply only the author's v3 dictionary.",
+    "Enumerate 11 through 18 stimulus codes. Within the set of matched v3 IDs, check each of the eight states is present by participant and determine whether order and counts agree across acquisition outputs, recording mismatches without rewriting or shifting events.",
+    "Document native clock rate, named hardware timing and eye/muscle channels, event acquisition provenance and whether preprocessing is continuous or segmented. Never assert physical onset from a software event or native sample number alone.",
+    "Check exact archive size, published MD5 of small archives, verified range response etag for the large ZIP, local CRC and SHA-256 for the accessed members, and a separately written count reader. Do not download the full EEG ZIP."
+  ],
+  "scientific_boundary": "Common fixed A/B and associated left/right hand do not distinguish letter identity from hand coding. Bold italic marks NoGo and no imagine/retain instruction exists. An eventual contrast could challenge a pure screen-position explanation, subject to full timing and split independence. This is an eligibility audit only and does not change Counterbalance V2 or Nasrawi."
+}
