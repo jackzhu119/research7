@@ -1,0 +1,40 @@
+{
+  "acoustic_receiver_used": false,
+  "alternate_numbered_pair": {
+    "max_absolute_correlation": 0.11103934825980685
+  },
+  "eeg_scoring_run": false,
+  "independently_verified_pair_span_rows": 16,
+  "measured_pairs": 16,
+  "native_frame_rate_hz": 1000,
+  "planned_reference_monitor_pairs": 32,
+  "planned_single_speaker_trials": 8,
+  "recording_count": 1,
+  "same_numbered_nonflat_pair": {
+    "first_lag_ms": [
+      3,
+      2,
+      2,
+      1,
+      2,
+      1,
+      4,
+      4
+    ],
+    "max_correlation": 0.9900148627242041,
+    "median_first_lag_ms": 2.0,
+    "min_correlation": 0.8263692785918477,
+    "second_lag_ms": [
+      3,
+      2,
+      2,
+      1,
+      2,
+      1,
+      4,
+      4
+    ],
+    "stable_lag_across_spans": 8
+  },
+  "undefined_flat_reference_pairs": 16
+}

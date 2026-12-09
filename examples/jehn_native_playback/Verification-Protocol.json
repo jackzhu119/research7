@@ -1,0 +1,8 @@
+{
+  "purpose": "Recompute the first/last planned single-speaker trials by independent direct affine fits at every original lag on both spans and all reference-monitor pairs. Verify indexed originals and synthetic recovery",
+  "codes": [111,124],
+  "coefficient_tolerance": 1e-8,
+  "reuse": "Frozen zero-based marker conversion, aux-only extraction, and resampling/filtering are shared; every alignment comparison uses separate direct mean and variance arithmetic.",
+  "synthetic": ["aperiodic exact shift under negative affine gain and offset", "known timing at boundary", "flat reference stays unresolved"],
+  "scope": "No neural values, no new trials, no changed reference or lag window."
+}

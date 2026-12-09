@@ -1,0 +1,32 @@
+{
+  "question": "Do native stimulus markers reproduce the WAV-file origin at independently recorded electrical loudspeaker monitor channels in the one raw Jehn example?",
+  "data": "Zenodo 23232136 v2 raw example, first hardware segment, single subject. Exactly eight prelisted single-speaker triggers. The already-aligned cohort HDF5 is outside scope.",
+  "markers": [111,112,121,122,113,114,123,124],
+  "archive_base": "https://zenodo.org/api/records/23232136/files/",
+  "raw_size": 365192752,
+  "raw_md5": "0608879f69b43ddeeb6b5dfa15d67455",
+  "stimuli_size": 559089281,
+  "stimuli_download_span": [189086285,353429624],
+  "wav_deflate_members": [
+    [111,328865519,353429624,"d660588e"],
+    [112,312604103,328865424,"1cc30fe9"],
+    [121,189086285,218650800,"e0fe101f"],
+    [122,238139742,259487505,"8966cf84"],
+    [113,293568164,312604008,"7851369b"],
+    [114,278404631,293568069,"11742a33"],
+    [123,218650895,238139647,"92d22f64"],
+    [124,259487600,278404536,"5150e1a6"]
+  ],
+  "raw_member_crc": "e608bb02",
+  "marker_sha256": "0514463a55fff9834adcc3adcdd73728f3dd7bbdb68525db60adec313bfc9725",
+  "header_sha256": "bc88e4b55d12dd7d49f052a040c8368a73c8ee8733b05a5675eb714856660932",
+  "frame_geometry": {"rate":1000,"channels":33,"dtype":"<f4","aux_zero_based":[31,32]},
+  "wav_rate": 48000,
+  "native_excerpt_samples": [-400,6500],
+  "source_spans_native": [[500,2500],[3000,5000]],
+  "lag_samples": [-250,1250],
+  "feature": "Kaiser polyphase resampling from 48 kHz to 1 kHz. Centered common 81-tap 40–350 Hz FIR; use interior spans only. Align all original WAV channels with each of both native electrical monitors; retain undefined/flat spans without substitution. No routing inference from waveform match alone.",
+  "fit": "Maximize absolute Pearson at each integer lag for each planned span and channel pair, ties earliest. Report first-span lag, second-span maximum, second-span value at first-span lag, alternative peak outside ±10 samples, signed gain/correlation, monitor RMS and endpoints. Preserve the file-origin reference and any leading silence.",
+  "verification": "Direct time-domain centered affine fits independently verify lag choices on the fixed first and last trial. Archive all lag profiles (derived numeric statistics only), outputs, source verification and code; no source waveform or neural values are retained in the evidence archive.",
+  "limits": "Electrical waveform correspondence via an effective band-limited delay, no causal or acoustic ear inference. A weak/coupled monitor may match or an out-of-range/boundary optimum may be indeterminate. No device, speaker-side, participant-population or EEG scoring claims."
+}

@@ -1,0 +1,7 @@
+# Ear-side calibration sources
+
+The public Hearpiece human corpus contains near-eardrum probe recordings for 25 listeners and repeated insertions. Its published driver responses are derived pressure-per-voltage impulse responses at 44.1 kHz, with 44 negative-time padding samples and per-output timing shifts for calibration drift. They should not be interpreted by treating sample zero or the largest peak as an experimental command-to-ear timestamp. [Human corpus](https://doi.org/10.5281/zenodo.4280526) · [Documentation](https://zenodo.org/records/4280526/files/Documentation.pdf)
+
+The complementary KEMAR release includes an actual 48 kHz electrical loopback file and ear-simulator pressure responses in the same archive. Driver responses are already loopback compensated. The directory and methods verify an independently measured pressure path, with no shared EEG task marker or evidence of ear arrival for the frozen cohort. This metadata screen used no calibration waveforms. [Manikin corpus](https://doi.org/10.5281/zenodo.23667308)
+
+Another public EEG near-match uses repeated hand-open/closed GIFs across kinesthetic and visual imagery. Its released program places kinesthetic first and visual second for every participant, alternates open/closed trials, and has no independent left/right or retain label. The logical stimulus timestamps are not physical display measurement. [Dataset](https://doi.org/10.6084/m9.figshare.33440344.v1)
