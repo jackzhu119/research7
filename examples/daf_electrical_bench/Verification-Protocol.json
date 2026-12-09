@@ -1,0 +1,7 @@
+{
+  "purpose":"Verify the frozen native lag choices with arithmetic independent of FFT in blocks at 2, 26 and 48 seconds. Verify raw annex SHA. Check earlier-ear support on fixed rational commissioning fixtures.",
+  "direct_blocks":[2,26,48],
+  "comparison":"Direct centered-vector dot product and L2 norms for all 1001 lags, baseband and first differences. Require exact integer peak and Pearson coefficient within floating arithmetic tolerance.",
+  "symbolic_controls":"Fixed examples prove earliest ear can change despite a matching electrical reference, and that a preceding digital/electrical path can enter an acoustic pre-window.",
+  "scope":"Nonhuman audio bench and synthetic clocks only. Read no participant signals."
+}

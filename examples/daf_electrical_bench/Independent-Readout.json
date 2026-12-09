@@ -1,0 +1,63 @@
+{
+  "direct_verified_blocks": [
+    {
+      "baseband": {
+        "lag_samples": 378,
+        "peak_correlation": 0.87091670177042
+      },
+      "difference": {
+        "lag_samples": 378,
+        "peak_correlation": 0.7886727265746195
+      },
+      "start_s": 2
+    },
+    {
+      "baseband": {
+        "lag_samples": 378,
+        "peak_correlation": 0.8953589677020974
+      },
+      "difference": {
+        "lag_samples": 377,
+        "peak_correlation": 0.8642398839163249
+      },
+      "start_s": 26
+    },
+    {
+      "baseband": {
+        "lag_samples": 0,
+        "peak_correlation": 0.7836688526502611
+      },
+      "difference": {
+        "lag_samples": 0,
+        "peak_correlation": 0.06044760384224025
+      },
+      "start_s": 48
+    }
+  ],
+  "ear_synthetic": {
+    "acoustic_pre_window_can_contain_electric_path": true,
+    "ear_grids": [
+      253,
+      507
+    ],
+    "ear_grids_under_two_to_four_sample_interval": [
+      [
+        253
+      ],
+      [
+        507,
+        508
+      ]
+    ],
+    "fixed_electric_plus_three_grids": [
+      253,
+      508
+    ],
+    "identical_electrical_different_ear_grids": [
+      253,
+      254
+    ]
+  },
+  "participant_data_used": false,
+  "source_annex_sha_verified": true
+}

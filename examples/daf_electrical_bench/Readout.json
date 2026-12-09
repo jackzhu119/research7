@@ -1,0 +1,354 @@
+{
+  "block_estimates": [
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8709167017704234
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.7886727265746225
+      },
+      "role": "fixed_calibration",
+      "start_s": 2
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8725532161722872
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.7724539698514652
+      },
+      "role": "heldout",
+      "start_s": 4
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8979220668304161
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8786473703426044
+      },
+      "role": "heldout",
+      "start_s": 6
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8463943377527756
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8551297319639294
+      },
+      "role": "heldout",
+      "start_s": 8
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8409214527639771
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8429496773758316
+      },
+      "role": "heldout",
+      "start_s": 10
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8637559838476162
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.874195778893121
+      },
+      "role": "heldout",
+      "start_s": 12
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8882674627717838
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8986811191031511
+      },
+      "role": "heldout",
+      "start_s": 14
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8716274127142521
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8637393279278426
+      },
+      "role": "heldout",
+      "start_s": 16
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8649249035871535
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8539621409049523
+      },
+      "role": "heldout",
+      "start_s": 18
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8567763676759594
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8412287203283806
+      },
+      "role": "heldout",
+      "start_s": 20
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.9061424739167744
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.861240518514802
+      },
+      "role": "heldout",
+      "start_s": 22
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8958519005350253
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.853691904362521
+      },
+      "role": "heldout",
+      "start_s": 24
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8953589677021017
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8642398839163229
+      },
+      "role": "heldout",
+      "start_s": 26
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.795506551776587
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.7921995724399673
+      },
+      "role": "heldout",
+      "start_s": 28
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8143576090741975
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.7657582799960021
+      },
+      "role": "heldout",
+      "start_s": 30
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8593709954208648
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8567280328308173
+      },
+      "role": "heldout",
+      "start_s": 32
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8271620711358042
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.7826659018726605
+      },
+      "role": "heldout",
+      "start_s": 34
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 378,
+        "peak_correlation": 0.8506292508937433
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.7988501657158699
+      },
+      "role": "heldout",
+      "start_s": 36
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8753234728995526
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8609023441393775
+      },
+      "role": "heldout",
+      "start_s": 38
+    },
+    {
+      "baseband": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.7349000086808827
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.8496701198916009
+      },
+      "role": "heldout",
+      "start_s": 40
+    },
+    {
+      "baseband": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.7914788651803123
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 377,
+        "peak_correlation": 0.0723381330931177
+      },
+      "role": "heldout",
+      "start_s": 42
+    },
+    {
+      "baseband": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.7808470769717153
+      },
+      "difference": {
+        "boundary": false,
+        "lag_samples": 153,
+        "peak_correlation": 0.057364684520345315
+      },
+      "role": "heldout",
+      "start_s": 44
+    },
+    {
+      "baseband": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.7939699309828572
+      },
+      "difference": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.05591571888269283
+      },
+      "role": "heldout",
+      "start_s": 46
+    },
+    {
+      "baseband": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.7836688526502636
+      },
+      "difference": {
+        "boundary": true,
+        "lag_samples": 0,
+        "peak_correlation": 0.06044760384224047
+      },
+      "role": "heldout",
+      "start_s": 48
+    }
+  ],
+  "decoder_scoring_run": false,
+  "participant_data_used": false,
+  "sample_hz": 100000,
+  "summary": {
+    "calibration_samples": 378,
+    "heldout_max_between_estimators_discrepancy": 377,
+    "heldout_max_fixed_lag_discrepancy": 378,
+    "heldout_primary_boundary_maxima": 4,
+    "heldout_primary_max": 378,
+    "heldout_primary_median": 378.0,
+    "heldout_primary_min": 0,
+    "measured_heldout_blocks": 23,
+    "planned_heldout_blocks": 23
+  }
+}

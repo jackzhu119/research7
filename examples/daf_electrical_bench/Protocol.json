@@ -1,0 +1,17 @@
+{
+  "study": "Nonhuman DAF electrical passthrough block stability",
+  "purpose": "Test whether a lag estimated in one predesignated electrical calibration block aligns later blocks of the same independent bench recording, and whether a first-difference lag estimator agrees.",
+  "source": "OpenNeuro ds005403 1.0.1 sourcedata/mic-test/daf-passthrough-gain-test only. Use no participant records, EEG, EOG, EGG, voice outcomes, transcription, auditory condition analyses, or published human scores.",
+  "url": "https://s3.amazonaws.com/openneuro.org/ds005403/sourcedata/mic-test/daf-passthrough-gain-test.eeg",
+  "sha256": "a01409bb0f2480cae9a1276809fca6d069efd9877f5269569e40593726b2a37f",
+  "object_size": 41560000,
+  "sample_rate": 100000,
+  "released_frames": 5195000,
+  "layout": "Little-endian IEEE_FLOAT_32 multiplex; microphone-preamp electrical voltage then headphone-drive voltage. 10 microsecond ADC sample interval.",
+  "fixed_blocks_seconds": {"calibration_start":2,"heldout_starts":[4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48],"duration":2},
+  "lag_samples": {"min":0,"max":1000},
+  "estimator": "For each fixed microphone block, align headset voltage at each integer positive lag. Maximize signed Pearson waveform correlation, earliest on a tie. Center and normalize both sequences independently at each lag. Whole baseband is primary. The same frozen calculation on first differences gives a separate phase-sensitive technical check.",
+  "readout": ["fixed calibration lag","all held-out best integer lags in native samples","error to the first-block correction","native sample disagreements between estimators","undefined and boundary maxima retained in denominator"],
+  "independence": "Calculate exact direct time-domain Pearson at all 1001 candidates in preselected windows starting 2, 26, and 48 s, using vector blocks. Compare both estimators strictly in integer sample units and compare peak value numerically. All bytes are checked against the publisher annex SHA.",
+  "limits": "Single prerecorded nonhuman bench run. Lag includes the shared control computer and signal conditioning. No digital trial-send marker or acoustic receiver is present. Blocks measure within-run stability, not device/person exchangeability or strict acoustic onset. No raw music/electrical waveform is redistributed."
+}
