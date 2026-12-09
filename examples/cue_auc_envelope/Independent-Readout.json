@@ -1,0 +1,95 @@
+{
+  "participant_data_used": false,
+  "row_distributions": [
+    {
+      "caps": [
+        1,
+        2
+      ],
+      "checked_tables": 11025,
+      "expected_auc": "461/512",
+      "expected_tables": 11025,
+      "negative": [
+        1,
+        3
+      ],
+      "positive": [
+        3,
+        1
+      ],
+      "sharp_rank_auc": "461/512"
+    },
+    {
+      "caps": [
+        0,
+        2
+      ],
+      "checked_tables": 2205,
+      "expected_auc": "23/32",
+      "expected_tables": 2205,
+      "negative": [
+        2,
+        2
+      ],
+      "positive": [
+        2,
+        2
+      ],
+      "sharp_rank_auc": "23/32"
+    },
+    {
+      "caps": [
+        1,
+        1
+      ],
+      "checked_tables": 5625,
+      "expected_auc": "119/128",
+      "expected_tables": 5625,
+      "negative": [
+        1,
+        3
+      ],
+      "positive": [
+        4,
+        0
+      ],
+      "sharp_rank_auc": "119/128"
+    },
+    {
+      "caps": [
+        0,
+        0
+      ],
+      "checked_tables": 225,
+      "expected_auc": "1",
+      "expected_tables": 225,
+      "negative": [
+        0,
+        4
+      ],
+      "positive": [
+        4,
+        0
+      ],
+      "sharp_rank_auc": "1"
+    },
+    {
+      "caps": [
+        4,
+        2
+      ],
+      "checked_tables": 33075,
+      "expected_auc": "63/64",
+      "expected_tables": 33075,
+      "negative": [
+        3,
+        1
+      ],
+      "positive": [
+        2,
+        2
+      ],
+      "sharp_rank_auc": "63/64"
+    }
+  ]
+}

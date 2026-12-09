@@ -1,0 +1,17 @@
+{
+  "question": "What is the largest possible tie-aware AUROC of a nuisance-only score when coarse cue probabilities are fixed and residual key dependence of a finer cue/context state is bounded?",
+  "given": ["two finite coarse cue distributions p and q", "for each cue, an upper bound epsilon on conditional total variation of finer nuisance state"],
+  "claim": "Split each cue into a state exclusive to key R, one shared state, and a state exclusive to key L, assigning corresponding conditional masses epsilon, 1-epsilon, epsilon. The likelihood-ratio ranking of this canonical refinement has the sharp maximum AUROC across compatible nuisance distributions.",
+  "inputs": {
+    "type": "synthetic finite probability tables only",
+    "coarse_mass_units": 4,
+    "coarse_R_L_first_cell_weights": [[2, 2], [3, 1], [1, 2], [0, 2]],
+    "conditional_mass_units": 3,
+    "conditional_nuisance_states": 3,
+    "epsilon_numerators": [0, 1, 2, 3]
+  },
+  "primary_check": "For four specified coarse cue pairs and all sixteen per-cue variation cap vectors, exhaustively enumerate all pairs of conditional three-state laws on the mass grid, compute the pairwise ranking supremum from finite masses by an independent formula, and require exact equality to the analytic envelope.",
+  "boundary_checks": ["disjoint coarse support gives 1", "identical measured cues and no residual dependence give 1/2", "equal cap obeys 1-(1-epsilon)^2(1-base_AUC)", "conditional bounds in one-label strata do not affect the answer"],
+  "interpretation": "An unknown context bound is not supplied by observed coarse balance. No study protocol, threshold, participant inclusion, model scoring, or physiological interpretation is changed.",
+  "data_or_models": "No participant records, EEG, scores, Colab or training."
+}
