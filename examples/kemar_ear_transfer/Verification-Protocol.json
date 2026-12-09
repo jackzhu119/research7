@@ -1,0 +1,7 @@
+{
+  "scope": "Second arithmetic implementation for all 12 released paths and both engineered tones. The source-channel labels and immutable tone bytes are shared deliberately.",
+  "method": "Direct full convolution, then Parseval energy-centroid inner product in the frequency domain. Compare with the FFT convolution/time-domain first moment. Use fixed numerical precision and re-hash every released member.",
+  "synthetic": "Common pure delay/gain predicts zero differential; two paths separated by 48 samples permit a nonzero differential; adding 141 global delay samples and negative scalar preserves that differential.",
+  "numerical_absolute_tolerance_samples": 1e-8,
+  "limits": "These check arithmetic, not independent acoustic recordings, microphone drift or physical onset."
+}

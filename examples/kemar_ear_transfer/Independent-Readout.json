@@ -1,0 +1,12 @@
+{
+  "participant_data_used": false,
+  "pure_gain_delay_case_both_tones_samples": [
+    43.0,
+    43.000000000010914
+  ],
+  "shifted_negative_gain_two_path_delta_samples": 41.28429175337351,
+  "tone_path_pairs": 24,
+  "two_path_delta_samples": 41.284291753379875,
+  "verified_paths": 12,
+  "worst_numerical_difference_samples": 1.4551915228366852e-11
+}

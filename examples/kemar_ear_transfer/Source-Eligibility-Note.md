@@ -1,0 +1,3 @@
+# Bilateral imagery dataset eligibility
+
+Cao et al. randomized combinations of left/right hand and two imagery tasks in 17 participants. Both tasks instruct motor imagery. One requires arm swinging imagery and the other ipsilateral grasp imagery with spatial attention to the target. The cue shows the task and side in advance. Rest follows each trial and was not independently assigned as a same-cue retention task. The author repository supplied a manuscript PDF and did not list native EEG or event files. This is a design precedent for the interaction of covert attention with motor imagery. Eligibility for an independent bilateral Imagine/Retain study remains unsupported. [Article](https://doi.org/10.1109/TNSRE.2026.3683767) · [Author record](https://osf.io/vgm9u/)

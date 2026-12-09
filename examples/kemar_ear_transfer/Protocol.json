@@ -1,0 +1,23 @@
+{
+  "question": "Do loopback-compensated ear-simulator paths behave as one gain and delay across the two fixed Research7 engineering cues, and does a tone-difference measure persist across independent reinsertions?",
+  "source": "KEMAR Hearpiece database Zenodo 23667308. One manikin. Two documented physical fittings, each with three published independent insertions. Select only each ipsilateral inner driver to its same-side ear-simulator recording, by author-labeled channels. No participant or EEG data.",
+  "archive_url": "https://zenodo.org/api/records/23667308/files/Hearpiece_KEMAR_Room_Database.zip/content",
+  "archive_size": 1658479452,
+  "archive_publisher_md5": "de37011b9b4272cd0723e13dc681f543",
+  "documentation_md5": "4f687dd4f99b39e63d33a962fd4f69d2",
+  "compressed_members": [
+    ["Loopback",1602459627,1605036502,"c332b3d3",2587035],
+    ["AC0031_1",1655585453,1656065865,"87b911d9",501294],
+    ["AC0031_2",1656065979,1656546360,"63d11c0e",501268],
+    ["AC0031_3",1656546474,1657026945,"43fa33e3",501343],
+    ["AV0006_1",1657027059,1657507823,"66957d39",501631],
+    ["AV0006_2",1657507937,1657988675,"06e3f320",501614],
+    ["AV0006_3",1657988789,1658469333,"89c72612",501420]
+  ],
+  "inputs": "Use the registered engineering generator's actual 440 and 660 Hz PCM cue samples, at 48 kHz with their 10 ms ramps and 200 ms duration. Both cues and the generator have immutable hashes. The original Counterbalance V2 archive remains separate and unchanged.",
+  "convolution": "Full linear convolution of each cue with a 1536-sample released compensated ear-simulator path. No clipping or per-path window changes. The documented loopback is checked for traceability only and is not subtracted again.",
+  "primary_math": "For a waveform define mu=sum n*y[n]^2/sum y[n]^2 over full support. Report Delta=(mu(y660)-mu(x660))-(mu(y440)-mu(x440)) in native samples and milliseconds. The difference cancels a common delay and each normalized centroid cancels scalar gain. A single common gain/delay path predicts zero. Report all six insertions per side and the range across three insertions within each fitting and side.",
+  "secondary_descriptive": "Energy 10–90 percent duration change and total output energy gain for both cues. No tuned tolerances, score selection, latency threshold, biological inference, or device-independent latency bound.",
+  "independent": "Check both tone centroids via direct linear convolution and Parseval inner products, then verify exact gain/shift cancellation and a synthetic two-path counterexample. All 12 published paths are included.",
+  "publication": "CC BY-SA 4.0 author archive. Verify selected member CRCs and bytes; original member payloads stay local and are not redistributed. Only analysis code, tone authorship, inputs hashes, aggregate numerical results, and documentary evidence are shared."
+}

@@ -1,0 +1,63 @@
+{
+  "by_configuration": {
+    "AC0031": {
+      "440_minus_660_centroid_ms_range": [
+        0.06235045234177505,
+        0.18610261868684574
+      ],
+      "by_ear": {
+        "left": {
+          "gap_ms": [
+            0.09885013990034015,
+            0.13922353672793028,
+            0.0739351809300312
+          ],
+          "insertions": 3,
+          "spread_ms": 0.06528835579789909
+        },
+        "right": {
+          "gap_ms": [
+            0.06235045234177505,
+            0.18610261868684574,
+            0.16076181498569517
+          ],
+          "insertions": 3,
+          "spread_ms": 0.12375216634507069
+        }
+      }
+    },
+    "AV0006": {
+      "440_minus_660_centroid_ms_range": [
+        0.7017965319657264,
+        0.7844673366651591
+      ],
+      "by_ear": {
+        "left": {
+          "gap_ms": [
+            0.7181224207544119,
+            0.7419954482304737,
+            0.7844673366651591
+          ],
+          "insertions": 3,
+          "spread_ms": 0.0663449159107472
+        },
+        "right": {
+          "gap_ms": [
+            0.7590215544290496,
+            0.7649620797390261,
+            0.7017965319657264
+          ],
+          "insertions": 3,
+          "spread_ms": 0.06316554777329964
+        }
+      }
+    }
+  },
+  "eeg_scoring_run": false,
+  "fittings": 2,
+  "independent_tone_path_pairs": 24,
+  "manikin_count": 1,
+  "planned_paths": 12,
+  "sample_hz": 48000,
+  "separate_ear_side_arrival_measured": false
+}
