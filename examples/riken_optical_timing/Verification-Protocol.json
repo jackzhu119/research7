@@ -1,0 +1,5 @@
+{
+  "purpose": "Verify retained photosensor-only evidence and timing summary without reading neural values or classification outcomes.",
+  "check": "Check all 400 fixed-length extracted spans and stored SHA in order. Recompute both estimators independently using direct per-segment means over the 6 fixed ordinal source windows, and independently reread the range bytes of those 6 windows. Recount aggregate distributions, covered denominators and polarity for all 400 rows.",
+  "window_ordinals_zero_based": [0,1,198,199,398,399]
+}

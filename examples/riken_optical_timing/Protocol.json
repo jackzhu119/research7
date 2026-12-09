@@ -1,0 +1,18 @@
+{
+  "question": "Can digital event times and optical edges be measured separately and reproducibly from the public RIKEN hardware channels?",
+  "paper": "10.1016/j.dib.2025.112400",
+  "data_accession": "https://neurodata.riken.jp/id/20251213-001",
+  "channel_scope": "One listed visual run, sub-01 run-05, screened before analog samples were read. Decode and save only PhotoSensor. Do not inspect neural or ocular values, participant behavior, or condition-specific effects.",
+  "url": "https://neurodata.riken.jp/api/v3/files/50825754-86a9-4455-aad1-f694426c4c6d/download/",
+  "container_bytes": 1310301312,
+  "sample_hz": 10000,
+  "channels": 67,
+  "photosensor_zero_based_channel": 66,
+  "raw_format": "multiplexed IEEE_FLOAT_32 little endian",
+  "planned_markers": "All 200 numerical onset triggers (2,4,8,16,130,132,136,144) and their 200 adjacent offsets of onset code plus one. Native BrainVision positions are one-based. Match BIDS times and trigger numbers by native clock exactly; use no verbal condition labels for analysis. Control triggers 1 and 255 are outside the stated denominator.",
+  "windows": {"native_relative_inclusive_start": -150, "native_relative_exclusive_end": 600, "search_interior_min_samps_each_side": 50, "secondary_half_filter_span_samples": 10},
+  "primary": "On every fixed PhotoSensor window fit one step with two separate segment means. Minimize summed within-segment squared deviations, with ordered earliest split for ties, and record signed marker-to-optical delay. No sample- or trial-level performance gate. A flat/nonfinite patch has no identifiable optical edge and remains unresolved in the original planned denominator.",
+  "independent": "Compute the largest absolute difference of means on two adjacent ten-sample bands, with the same allowed split positions and tie rule. Compute distribution of method disagreements and onset polarity. Both estimators apply to the whole planned set.",
+  "refusals": "Do not use checkerboard contrast, classify EEG, or infer physiological timing. The diode measures upper display corner light, not necessarily light at the target or a transferable audio/imagery offset.",
+  "reuse": "Repository metadata states CC BY-NC 4.0. Keep bounded native auxiliary traces and row receipts in Drive; only original code, schema and aggregate measurements in public Git."
+}

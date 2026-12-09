@@ -1,0 +1,42 @@
+{
+  "clock_hz": 10000,
+  "full_marker_and_bids_agreement": 400,
+  "native_neural_values_decoded": false,
+  "scoring_run": false,
+  "summary": {
+    "offset": {
+      "absolute_algorithm_difference_samples": {
+        "maximum": 1,
+        "median": 0.0,
+        "minimum": 0
+      },
+      "digital_to_light_delay_samples": {
+        "maximum": 109,
+        "median": 61.5,
+        "minimum": 7
+      },
+      "measured": 200,
+      "negative_polarity": 200,
+      "planned": 200,
+      "positive_polarity": 0,
+      "unresolved": 0
+    },
+    "onset": {
+      "absolute_algorithm_difference_samples": {
+        "maximum": 4,
+        "median": 2.0,
+        "minimum": 1
+      },
+      "digital_to_light_delay_samples": {
+        "maximum": 127,
+        "median": 74.0,
+        "minimum": 20
+      },
+      "measured": 200,
+      "negative_polarity": 0,
+      "planned": 200,
+      "positive_polarity": 200,
+      "unresolved": 0
+    }
+  }
+}
