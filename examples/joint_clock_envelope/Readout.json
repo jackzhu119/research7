@@ -1,0 +1,453 @@
+{
+  "human_data_used": false,
+  "independent_checks": [
+    {
+      "direct_tie_aware_paired_auroc": true,
+      "fixture": "common_offset_cancellation",
+      "vectors_verified": 2
+    },
+    {
+      "direct_tie_aware_paired_auroc": true,
+      "fixture": "exact_joint_boundary",
+      "vectors_verified": 4
+    },
+    {
+      "direct_tie_aware_paired_auroc": true,
+      "fixture": "calibrated_drift_and_ties",
+      "vectors_verified": 19
+    },
+    {
+      "direct_tie_aware_paired_auroc": true,
+      "fixture": "empty_bracket",
+      "vectors_verified": 0
+    },
+    {
+      "direct_tie_aware_paired_auroc": false,
+      "fixture": "coincident_break_lines",
+      "vectors_verified": 2
+    },
+    {
+      "direct_tie_aware_paired_auroc": false,
+      "fixture": "point_calibration",
+      "vectors_verified": 1
+    },
+    {
+      "direct_tie_aware_paired_auroc": false,
+      "fixture": "vertical_halfplane_touch",
+      "vectors_verified": 2
+    }
+  ],
+  "missing_clock_invalidates_envelope": true,
+  "score_fixtures": [
+    {
+      "anchor_vectors": [
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            50
+          ],
+          "clock_witness": [
+            "-1/2",
+            "0"
+          ],
+          "interaction": "0"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            51
+          ],
+          "clock_witness": [
+            "1/4",
+            "0"
+          ],
+          "interaction": "0"
+        }
+      ],
+      "clock_feasible": true,
+      "independent_marginal_interaction_outer": [
+        "-2",
+        "2"
+      ],
+      "joint_interaction": [
+        "0",
+        "0"
+      ],
+      "name": "common_offset_cancellation"
+    },
+    {
+      "anchor_vectors": [
+        {
+          "anchors": [
+            20,
+            30,
+            41,
+            51
+          ],
+          "clock_witness": [
+            "0",
+            "0"
+          ],
+          "interaction": "-3/2"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            41,
+            51
+          ],
+          "clock_witness": [
+            "0",
+            "-1/2"
+          ],
+          "interaction": "-3/2"
+        },
+        {
+          "anchors": [
+            21,
+            30,
+            41,
+            51
+          ],
+          "clock_witness": [
+            "0",
+            "1/4"
+          ],
+          "interaction": "1/2"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            51
+          ],
+          "clock_witness": [
+            "3/8",
+            "-1/4"
+          ],
+          "interaction": "1/2"
+        }
+      ],
+      "clock_feasible": true,
+      "independent_marginal_interaction_outer": [
+        "-3/2",
+        "1/2"
+      ],
+      "joint_interaction": [
+        "-3/2",
+        "1/2"
+      ],
+      "name": "exact_joint_boundary"
+    },
+    {
+      "anchor_vectors": [
+        {
+          "anchors": [
+            20,
+            30,
+            39,
+            49,
+            58,
+            69
+          ],
+          "clock_witness": [
+            "-1/2",
+            "-1/4"
+          ],
+          "interaction": "1/4"
+        },
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            49,
+            58,
+            69
+          ],
+          "clock_witness": [
+            "-3/8",
+            "-1/4"
+          ],
+          "interaction": "0"
+        },
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            50,
+            58,
+            69
+          ],
+          "clock_witness": [
+            "-1/8",
+            "-1/4"
+          ],
+          "interaction": "-1/2"
+        },
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            50,
+            58,
+            70
+          ],
+          "clock_witness": [
+            "-3/16",
+            "-5/24"
+          ],
+          "interaction": "-5/4"
+        },
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            50,
+            59,
+            70
+          ],
+          "clock_witness": [
+            "-5/48",
+            "-5/24"
+          ],
+          "interaction": "-3/2"
+        },
+        {
+          "anchors": [
+            20,
+            30,
+            40,
+            50,
+            59,
+            71
+          ],
+          "clock_witness": [
+            "-13/48",
+            "1/144"
+          ],
+          "interaction": "-1"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            40,
+            50,
+            59,
+            70
+          ],
+          "clock_witness": [
+            "-1/48",
+            "-5/24"
+          ],
+          "interaction": "-5/4"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            40,
+            50,
+            59,
+            71
+          ],
+          "clock_witness": [
+            "-1/16",
+            "-1/40"
+          ],
+          "interaction": "-3/4"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            40,
+            50,
+            60,
+            71
+          ],
+          "clock_witness": [
+            "-7/288",
+            "1/144"
+          ],
+          "interaction": "-1"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            40,
+            51,
+            60,
+            71
+          ],
+          "clock_witness": [
+            "-5/288",
+            "1/144"
+          ],
+          "interaction": "-7/4"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            41,
+            51,
+            60,
+            71
+          ],
+          "clock_witness": [
+            "-1/144",
+            "1/144"
+          ],
+          "interaction": "-1/2"
+        },
+        {
+          "anchors": [
+            20,
+            31,
+            41,
+            51,
+            60,
+            72
+          ],
+          "clock_witness": [
+            "-1/48",
+            "19/120"
+          ],
+          "interaction": "-1/2"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            40,
+            50,
+            59,
+            70
+          ],
+          "clock_witness": [
+            "1/16",
+            "-1/4"
+          ],
+          "interaction": "-1/2"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            40,
+            50,
+            59,
+            71
+          ],
+          "clock_witness": [
+            "7/48",
+            "-13/168"
+          ],
+          "interaction": "0"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            50,
+            59,
+            70
+          ],
+          "clock_witness": [
+            "173/880",
+            "-21/220"
+          ],
+          "interaction": "1/2"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            50,
+            59,
+            71
+          ],
+          "clock_witness": [
+            "69/352",
+            "-23/264"
+          ],
+          "interaction": "1"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            51,
+            59,
+            71
+          ],
+          "clock_witness": [
+            "103/504",
+            "-4/63"
+          ],
+          "interaction": "0"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            51,
+            60,
+            71
+          ],
+          "clock_witness": [
+            "313/1440",
+            "-19/360"
+          ],
+          "interaction": "0"
+        },
+        {
+          "anchors": [
+            21,
+            31,
+            41,
+            51,
+            60,
+            72
+          ],
+          "clock_witness": [
+            "3/40",
+            "11/80"
+          ],
+          "interaction": "0"
+        }
+      ],
+      "clock_feasible": true,
+      "independent_marginal_interaction_outer": [
+        "-2",
+        "2"
+      ],
+      "joint_interaction": [
+        "-7/4",
+        "1"
+      ],
+      "name": "calibrated_drift_and_ties"
+    },
+    {
+      "anchor_vectors": [],
+      "clock_feasible": false,
+      "name": "empty_bracket"
+    }
+  ]
+}

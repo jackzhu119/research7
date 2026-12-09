@@ -1,0 +1,11 @@
+{
+  "question": "Can a common offset/drift calibration bracket yield an exact sensitivity range for the whole paired AUROC interaction without treating its four AUROCs as independently timed?",
+  "scientific_scope": "Prospective hardware timing sensitivity for Counterbalance V2. The original nominal time windows, inclusion, weights, and scoring are unchanged. No biological inference.",
+  "model": "Within one continuous clock segment, trial i has affine physical onset nominal_i + offset + drift * elapsed_i in native-sample units. Candidate start is the ceiling. The calibration region is a closed bounded rectangle intersected with optional non-strict affine calibration halfplanes. Trial-specific residuals, resets and uncertain changing ear selection are outside this scope.",
+  "synthetic_inputs": "See Fixtures.json. All trials have fixed labels and pre/post scores defined at every candidate native anchor. A missing score or undefined AUROC invalidates an exact envelope, never subsets trials.",
+  "primary": "Enumerate all ceiling vectors by rational vertical sweep through all line intersections and boundary events. For each jointly reachable vector evaluate the fixed half-tie interaction [post-pre in Imagine] minus [post-pre in Retain] on identical planned rows.",
+  "independent": "Independently enumerate Cartesian candidate anchor combinations, recover all vertices of each closed feasibility polygon and verify the strict lower bounds by the vertex barycenter. Compare the complete sets of anchors and the paired AUROC range by direct pair counts.",
+  "timing_ties": "The candidate condition is k-1 < onset <= k. Include boundary strata and exact line intersections. Preserve half ties for scoring.",
+  "failure_controls": "Include midnight-free abstract time. For a synthetic case with the same ranks in pre/post, the paired interaction is identically zero even though independently combining four AUROC ranges gives [-2,2]. Include calibration geometry that forces an exact-boundary-only anchor vector, a degenerate offset range and an empty calibration region.",
+  "output_scope": "Only rational and synthetic data. This result cannot establish a real calibration region or be used to select a favorable clock."
+}
