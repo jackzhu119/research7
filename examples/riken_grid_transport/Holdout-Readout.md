@@ -1,0 +1,9 @@
+# Held-out RIKEN optical timing and exact grid transport
+
+All 1,600 planned display-corner onsets were measured over eight untouched first runs. The original discovery run supplied the fixed 7.4 ms constant and did not enter the holdout. One run was from the same participant and seven were from different participants. All measured onsets were positive optical steps. There were no boundary-limited step estimates. Run-level median delays were 6.75 to 8.05 ms, and the entire descriptive range was 1.7 to 12.6 ms.
+
+Applying the discovery constant reduced mean absolute timing error from 7.43 to 2.51 ms over all onsets. It put 626 of 1,600 onsets (39.1%) at the same 250 Hz grid anchor as the optical estimate at the frozen phase. Each of the eight runs had zero feasible exact constant corrections at all 40 grid phases. This remains true when any anchor between the two photometric estimates is allowed for each onset. The independent half-grid search checked all 360 run-or-pooled phase settings. The result excludes a universal exact constant for these measured anchors and this grid. It leaves the mean error reduction intact.
+
+This technical check concerns the recorded upper display corner. It did not decode any neural, ocular or behavioral data. These descriptive values cannot be used as an ear-level timing correction or as a validated hard bound for another acquisition. The frozen EEG evaluations were not invoked.
+
+Restore metadata with the exact listed source manifests and use their linked BrainVision VHDR, VMRK and BIDS event hashes. The full restricted receipt also retains the photosensor-only samples and per-event intervals. Only original code and aggregates accompany this public report. [Dataset](https://neurodata.riken.jp/id/20251213-001) · [Article](https://doi.org/10.1016/j.dib.2025.112400)

@@ -1,0 +1,292 @@
+{
+  "by_run": [
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 1,
+      "max_delay_samples": 126,
+      "maximum_abs_frozen_residual_samples": 54,
+      "mean_abs_frozen_corrected_samples": 24.735,
+      "mean_abs_uncorrected_samples": 77.415,
+      "measured": 200,
+      "median_delay_samples": 80.5,
+      "min_delay_samples": 20,
+      "minimax_fixed_offset_radius_samples": 53.0,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 32,
+          "strict_lower": 123
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 32,
+          "strict_lower": 123
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 81,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": true
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 2,
+      "max_delay_samples": 119,
+      "maximum_abs_frozen_residual_samples": 56,
+      "mean_abs_frozen_corrected_samples": 24.7,
+      "mean_abs_uncorrected_samples": 71.97,
+      "measured": 200,
+      "median_delay_samples": 67.5,
+      "min_delay_samples": 18,
+      "minimax_fixed_offset_radius_samples": 50.5,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 20,
+          "strict_lower": 112
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 20,
+          "strict_lower": 113
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 82,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 3,
+      "max_delay_samples": 125,
+      "maximum_abs_frozen_residual_samples": 51,
+      "mean_abs_frozen_corrected_samples": 26.165,
+      "mean_abs_uncorrected_samples": 75.785,
+      "measured": 200,
+      "median_delay_samples": 76.0,
+      "min_delay_samples": 25,
+      "minimax_fixed_offset_radius_samples": 50.0,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 27,
+          "strict_lower": 110
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 27,
+          "strict_lower": 111
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 79,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 4,
+      "max_delay_samples": 120,
+      "maximum_abs_frozen_residual_samples": 54,
+      "mean_abs_frozen_corrected_samples": 25.065,
+      "mean_abs_uncorrected_samples": 75.965,
+      "measured": 200,
+      "median_delay_samples": 77.5,
+      "min_delay_samples": 20,
+      "minimax_fixed_offset_radius_samples": 50.0,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 24,
+          "strict_lower": 116
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 24,
+          "strict_lower": 116
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 73,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 5,
+      "max_delay_samples": 120,
+      "maximum_abs_frozen_residual_samples": 50,
+      "mean_abs_frozen_corrected_samples": 24.355,
+      "mean_abs_uncorrected_samples": 76.765,
+      "measured": 200,
+      "median_delay_samples": 79.5,
+      "min_delay_samples": 24,
+      "minimax_fixed_offset_radius_samples": 48.0,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 30,
+          "strict_lower": 114
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 30,
+          "strict_lower": 114
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 78,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 6,
+      "max_delay_samples": 120,
+      "maximum_abs_frozen_residual_samples": 56,
+      "mean_abs_frozen_corrected_samples": 25.29,
+      "mean_abs_uncorrected_samples": 73.18,
+      "measured": 200,
+      "median_delay_samples": 74.0,
+      "min_delay_samples": 18,
+      "minimax_fixed_offset_radius_samples": 51.0,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 25,
+          "strict_lower": 114
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 25,
+          "strict_lower": 114
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 73,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 7,
+      "max_delay_samples": 124,
+      "maximum_abs_frozen_residual_samples": 50,
+      "mean_abs_frozen_corrected_samples": 25.685,
+      "mean_abs_uncorrected_samples": 72.995,
+      "measured": 200,
+      "median_delay_samples": 73.0,
+      "min_delay_samples": 25,
+      "minimax_fixed_offset_radius_samples": 49.5,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 31,
+          "strict_lower": 113
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 31,
+          "strict_lower": 117
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 73,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    },
+    {
+      "boundary_estimates": 0,
+      "compatible_primary_phases": 0,
+      "compatible_span_phases": 0,
+      "holdout_run_ordinal": 8,
+      "max_delay_samples": 120,
+      "maximum_abs_frozen_residual_samples": 57,
+      "mean_abs_frozen_corrected_samples": 24.995,
+      "mean_abs_uncorrected_samples": 70.445,
+      "measured": 200,
+      "median_delay_samples": 70.0,
+      "min_delay_samples": 17,
+      "minimax_fixed_offset_radius_samples": 51.5,
+      "phase_zero": {
+        "between_estimators": {
+          "compatible": false,
+          "inclusive_upper": 28,
+          "strict_lower": 108
+        },
+        "phase": 0,
+        "primary": {
+          "compatible": false,
+          "inclusive_upper": 28,
+          "strict_lower": 119
+        }
+      },
+      "phase_zero_frozen_correction_agrees": 87,
+      "planned": 200,
+      "positive": 200,
+      "unresolved": 0,
+      "within_discovery_participant": false
+    }
+  ],
+  "decoder_scoring_run": false,
+  "neural_or_response_values_decoded": false,
+  "planned_runs": 8,
+  "totals": {
+    "compatible_primary_phases": 0,
+    "compatible_span_phases": 0,
+    "max_delay_samples": 126,
+    "maximum_abs_frozen_residual_samples": 57,
+    "mean_abs_frozen_corrected_samples": 25.12375,
+    "mean_abs_uncorrected_samples": 74.315,
+    "measured": 1600,
+    "median_delay_samples": 75.0,
+    "min_delay_samples": 17,
+    "minimax_fixed_offset_radius_samples": 54.5,
+    "phase_zero": {
+      "between_estimators": {
+        "compatible": false,
+        "inclusive_upper": 20,
+        "strict_lower": 123
+      },
+      "phase": 0,
+      "primary": {
+        "compatible": false,
+        "inclusive_upper": 20,
+        "strict_lower": 123
+      }
+    },
+    "phase_zero_frozen_correction_agrees": 626,
+    "planned": 1600,
+    "positive": 1600,
+    "unresolved": 0
+  }
+}

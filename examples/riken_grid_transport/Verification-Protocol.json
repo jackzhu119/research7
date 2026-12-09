@@ -1,0 +1,6 @@
+{
+  "purpose": "Independently check exact fixed-grid compatibility and photosensor-only provenance for the frozen held-out RIKEN audit.",
+  "geometry": "Re-enumerate all 40 phases and all half-native-sample representatives, covering exact integer boundaries. No use of the interval solver. Test the primary edge and between-estimator possibility range separately.",
+  "source_check": "Verify stored bytes of every retained sensor window and re-fetch the first planned optical window of every run that had coverage. Independently recalculate its two photometric step estimates with direct divided means. No alternate window is substituted.",
+  "no_more_data": "Use the frozen run list and source. Read no neural, ocular or behavioral values."
+}
