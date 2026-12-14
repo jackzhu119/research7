@@ -1,0 +1,142 @@
+{
+  "assumption": "Independent bounded score laws, finite draws",
+  "independent_grid_checks": 567,
+  "testing_overlap_checks": 42,
+  "rare_checks": 14,
+  "by_draws": {
+    "1": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.49,
+        "1/10": 0.45,
+        "1/4": 0.375,
+        "1/2": 0.25,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.01,
+        "empirical_rank_expectation": 0.01,
+        "positive_gap_rank_bias": -0.99,
+        "tie_rank_bias": -0.49,
+        "finite_order_expectation": 0.0,
+        "positive_gap_order_limit": 0.99
+      }
+    },
+    "2": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.485002,
+        "1/10": 0.42525,
+        "1/4": 0.31640625,
+        "1/2": 0.15625,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.005,
+        "empirical_rank_expectation": 0.009975,
+        "positive_gap_rank_bias": -0.990025,
+        "tie_rank_bias": -0.490025,
+        "finite_order_expectation": 0.004975,
+        "positive_gap_order_limit": 0.995
+      }
+    },
+    "3": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.4812549994,
+        "1/10": 0.406873125,
+        "1/4": 0.27520751953125,
+        "1/2": 0.103515625,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.0033333333333333335,
+        "empirical_rank_expectation": 0.009966703703703703,
+        "positive_gap_rank_bias": -0.9900332962962963,
+        "tie_rank_bias": -0.4900332962962963,
+        "finite_order_expectation": 0.00663337037037037,
+        "positive_gap_order_limit": 0.9966666666666667
+      }
+    },
+    "4": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.4781337479002,
+        "1/10": 0.391712203125,
+        "1/4": 0.24302101135253906,
+        "1/2": 0.070556640625,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.0025,
+        "empirical_rank_expectation": 0.0099625624609375,
+        "positive_gap_rank_bias": -0.9900374375390625,
+        "tie_rank_bias": -0.4900374375390625,
+        "finite_order_expectation": 0.0074625624609375,
+        "positive_gap_order_limit": 0.9975
+      }
+    },
+    "8": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.4686084066295828,
+        "1/10": 0.34649607485290623,
+        "1/4": 0.1585295511242748,
+        "1/2": 0.017299838364124298,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.00125,
+        "empirical_rank_expectation": 0.009956359204272354,
+        "positive_gap_rank_bias": -0.9900436407957276,
+        "tie_rank_bias": -0.49004364079572765,
+        "finite_order_expectation": 0.008706359204272355,
+        "positive_gap_order_limit": 0.99875
+      }
+    },
+    "16": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.4553054387605229,
+        "1/10": 0.2868200896115576,
+        "1/4": 0.07693838031148635,
+        "1/2": 0.0013016253995430695,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.000625,
+        "empirical_rank_expectation": 0.009953261441456127,
+        "positive_gap_rank_bias": -0.9900467385585439,
+        "tie_rank_bias": -0.49004673855854386,
+        "finite_order_expectation": 0.009328261441456128,
+        "positive_gap_order_limit": 0.999375
+      }
+    },
+    "32": {
+      "minimax_abs_bias": {
+        "0": 0.5,
+        "1/50": 0.43667993938889865,
+        "1/10": 0.21217799102933155,
+        "1/4": 0.021460681215398684,
+        "1/2": 9.575960732402095e-06,
+        "1": 0.0
+      },
+      "rare": {
+        "p": 0.0003125,
+        "empirical_rank_expectation": 0.00995171352484552,
+        "positive_gap_rank_bias": -0.9900482864751545,
+        "tie_rank_bias": -0.49004828647515447,
+        "finite_order_expectation": 0.00963921352484552,
+        "positive_gap_order_limit": 0.9996875
+      }
+    }
+  },
+  "matching": {
+    "configurations": 32,
+    "assignments": 6,
+    "mgf_checks": 17,
+    "global_bit_absolute_error": 0.5,
+    "invalid_independence_radius": 0.06790507578703098
+  },
+  "passed": true
+}
