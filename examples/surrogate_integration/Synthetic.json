@@ -1,0 +1,10 @@
+{
+  "grid_cases": 729,
+  "full_panels": 12,
+  "max_discrepancy": 1.1102230246251565e-16,
+  "positive_order_effect": 0.25,
+  "negative_order_effect": -0.75,
+  "min_distance_signed_roll": 0.27735009811261463,
+  "max_periodogram_error": 1.4210854715202004e-14,
+  "zero_label_increment_example_residual": 0.0
+}
