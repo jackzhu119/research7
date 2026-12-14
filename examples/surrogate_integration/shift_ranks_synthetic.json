@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "overlap_500": [
+    449,
+    449
+  ],
+  "small_window_checks": 182,
+  "margin_checks": 1709,
+  "tie_law_checks": 6561,
+  "reversal": [
+    {
+      "max_error": 5.618282762551752e-17,
+      "reversed_gram_gap": 0.5000000000000001
+    },
+    {
+      "max_error": 5.618282762551752e-17,
+      "reversed_gram_gap": 5.568315477264254e-17
+    }
+  ],
+  "witnesses": [
+    {
+      "eta": 0.125,
+      "score_change_upper": 0.001,
+      "continuous": {
+        "m": 2,
+        "c_exact": "3/8",
+        "p": 0.5721548674543647,
+        "A_lower": 0.3273611923517217,
+        "swapped_upper": 0.6726388076482783,
+        "change_lower": -0.34527761529655665
+      },
+      "lattice_A": 0.49151611328125,
+      "lattice_n": 1024,
+      "identity_error": 1.1102230246251565e-16
+    },
+    {
+      "eta": 0.0001220703125,
+      "score_change_upper": 9.765625e-07,
+      "continuous": {
+        "m": 2,
+        "c_exact": "3/8",
+        "p": 0.5721548674543647,
+        "A_lower": 0.3273611923517217,
+        "swapped_upper": 0.6726388076482783,
+        "change_lower": -0.34527761529655665
+      },
+      "lattice_A": 0.49151611328125,
+      "lattice_n": 1024,
+      "identity_error": 1.1102230246251565e-16
+    },
+    {
+      "eta": 0.125,
+      "score_change_upper": 0.001,
+      "continuous": {
+        "m": 32,
+        "c_exact": "916312070471295267/9223372036854775808",
+        "p": 0.8300130785941466,
+        "A_lower": 0.6889217106373331,
+        "swapped_upper": 0.3110782893626669,
+        "change_lower": 0.3778434212746662
+      },
+      "lattice_A": 0.7359619140625,
+      "lattice_n": 1024,
+      "identity_error": 1.1102230246251565e-16
+    },
+    {
+      "eta": 0.0001220703125,
+      "score_change_upper": 9.765625e-07,
+      "continuous": {
+        "m": 32,
+        "c_exact": "916312070471295267/9223372036854775808",
+        "p": 0.8300130785941466,
+        "A_lower": 0.6889217106373331,
+        "swapped_upper": 0.3110782893626669,
+        "change_lower": 0.3778434212746662
+      },
+      "lattice_A": 0.7359619140625,
+      "lattice_n": 1024,
+      "identity_error": 1.1102230246251565e-16
+    }
+  ]
+}
