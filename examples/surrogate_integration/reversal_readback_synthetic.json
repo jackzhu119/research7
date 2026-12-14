@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "n": 4,
+      "cases": 6912,
+      "reduced_terms": 36,
+      "derived": {
+        "minimum_scaled_gap": 1.8713485846554154,
+        "min_slack": 0.1553737096404857,
+        "minimum_normalized_overlap": 0.9375
+      },
+      "absolute_errors": {
+        "minimum_scaled_gap": 0.0,
+        "min_slack": 4.440892098500626e-16,
+        "minimum_normalized_overlap": 0.0
+      },
+      "archived_max_error": 8.881784197001252e-16
+    },
+    {
+      "n": 500,
+      "cases": 249500,
+      "reduced_terms": 124750,
+      "derived": {
+        "minimum_scaled_gap": 0.00015781106404743264,
+        "min_slack": 6.33224845388719e-10,
+        "minimum_normalized_overlap": 0.9999960000000016
+      },
+      "absolute_errors": {
+        "minimum_scaled_gap": 8.166752864247062e-17,
+        "min_slack": 9.050377634822748e-17,
+        "minimum_normalized_overlap": 0.0
+      },
+      "archived_max_error": 3.552713678800501e-15
+    }
+  ],
+  "padded_addresses": 650,
+  "addresses": 25500,
+  "passed": true,
+  "scope": "Reduced arithmetic on synthetic summaries only. No individual rank or score inference."
+}
