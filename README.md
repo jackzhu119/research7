@@ -1,6 +1,6 @@
-# Hand discrimination in motor imagery EEG
+# Decision stability in motor imagery EEG decoding
 
-Analysis code for a frozen three-channel decoder evaluated on cross-spectrum-preserving surrogates. The four cohorts comprise 105 participants and 7,500 physical trials. This repository contains the intervention, score analysis, verification routines and figure code. It does not distribute EEG recordings, model checkpoints, trial predictions or individual results.
+Analysis code for a frozen three-channel decoder evaluated on cross-spectrum-preserving surrogates. The four cohorts comprise 105 participants and 7,500 physical trials. This repository contains the intervention, paired decision and ranking analyses, verification routines and figure code. It does not distribute EEG recordings, model checkpoints, trial predictions or individual results.
 
 ## Run the numerical tests
 
@@ -52,12 +52,34 @@ The last two rows sum to the total on the same draws. A new draw set adds a sepa
 
 Average across fits within each block, runs within each participant, then participants equally within cohort. Use the paired participant differences for intervals. The original endpoint is I − T_4. The four-draw order analysis is retrospective. The 32-draw analysis reuses the development cohorts with separate new draws.
 
+## Measure changes in individual decisions
+
+The change and inspection analyses are retrospective. Apply the original threshold separately to each fit. A right-hand probability of at least 0.5 gives a right-hand decision. For one fit and block, use the same arrays as for `integration.block`.
+
+```python
+from decisions import paired_changes, review_order
+import numpy as np
+
+labels = [0, 0, 1, 1]
+scores = [.1, .9, .2, .8]
+alternative = [.9, .1, .2, .8]
+r = paired_changes(labels, scores, alternative)
+print(r["change"], r["net"], r["gross"], r["net_auc"])  # 0.5 0.0 1.0 0.0
+# For an offline review pass all intact fits, here illustrated with one.
+order = review_order(np.array([scores]))
+print(order[:len(order)//4])
+```
+
+* `change` is the fraction of trial and draw comparisons in which the class changes. It equals `worse` plus `better`. Their difference `net` is the loss in ordinary accuracy. All three rates use every comparison in the block.
+* For each right-left pair in each draw, `loss` and `gain` partition the change in concordance credit. Their difference is the AUROC loss. Their sum `gross` counts a change involving a tie as one half. `strict` counts only outright reversals.
+* `review_order` sorts physical trials within a block by the mean across fits of the absolute intact margin from 0.5. Supply trials in key order for deterministic ties. To evaluate a review of up to a quarter of each block, `review_block` uses the full perturbed array (fits by trials by draws). Aggregate the captured and total rates separately across runs and participants, then divide. Participants without changes stay in the calculation. This assesses offline inspection of changed decisions, including corrections. It does not estimate clinical risk or the error rate in an unscored stream.
+
 ## Replay from archived scores
 
 These commands require authorised local input files. They do not train a network or retrieve any participant records. Leave assertions enabled. Use fresh output paths and keep all results private.
 
 * `inputs/PhasePilot2/results` contains `by-subject.csv` and one `SEED.csv.gz` per fit (13, 29, 47, 71, 101), with subject, cohort, key, y, seed, rep, original and score columns.
-* `inputs/BondiPilot/results` contains the source-geometry files ending in `-source.csv.gz` with geometry and primary fields. `inputs/MetroXRAINEPilot/results/checkpoints` contains the files ending in `-main.csv.gz` with window and valid fields. Both use subject, run, key, y, seed, rep, original, repaired, cov_original and cov_repaired. Each external results directory also contains participant_metrics.csv and summary.json. Draw IDs are 0–3.
+* `inputs/BondiPilot/results` contains the source-geometry files ending in `-source.csv.gz` with geometry and primary fields. `inputs/MetroXRAINEPilot/results/checkpoints` contains the files ending in `-main.csv.gz` with window and valid fields. Both use subject, run, key, y, seed, rep, original, repaired, shift, cov_original and cov_repaired. Each external results directory also contains participant_metrics.csv and summary.json. Draw IDs are 0–3.
 * `inputs/run` contains Completion.json and panels/ with one NPZ per development participant. Each holds keys, y, intact (5 × trials), scores (2 × 5 × trials × 32), qc (2 × trials × 32 × 4), fingerprint, models and draws (12000–12031). Arm order is projected then plain. The quality columns are relative cross-periodogram error, relative sorted-amplitude error, maximum absolute circular similarity and relative covariance error.
 
 ```sh
@@ -65,10 +87,11 @@ mkdir -p outputs
 python four_draw.py inputs outputs/four
 python aggregate.py inputs/run inputs/PhasePilot2/results/by-subject.csv outputs/development
 python check_effects.py outputs/development inputs/PhasePilot2/results/by-subject.csv inputs/BondiPilot/results inputs/MetroXRAINEPilot/results outputs/checks.json
-python figures.py --tables outputs/four outputs/development outputs/figures
+python decisions.py inputs outputs/decisions
+python figures.py --tables outputs/decisions outputs/figures
 ```
 
-The four-draw program checks trial pairing, counts, identical comparator AUROCs, midranks against pair counts and archived participant values. The development analysis verifies panel hashes, the Brier decomposition and the ranking calculations using `direct.py`. The last command writes both figures as PDF and 600 dpi PNG. Its local values.json contains individual contrasts and can be reused with `python figures.py --values outputs/figures/values.json outputs/redraw`.
+The four-draw program checks trial pairing, counts, identical comparator AUROCs, midranks against pair counts and archived participant values. The development analysis verifies panel hashes, the Brier decomposition and the ranking calculations using `direct.py`. The decision analysis checks panel identity, verifies the two decompositions and calculates participant intervals and inspection curves. Its summary.json and review.json contain aggregate values in fractions. Its people.csv contains participant results. The last command writes both figures as PDF and 600 dpi PNG. Its local values.json contains unlabelled paired participant rates and cohort summaries and can be reused with `python figures.py --values outputs/figures/values.json outputs/redraw`.
 
 ## Sources
 

@@ -1,4 +1,4 @@
-"""Data-free regression tests for the paper's two numerical operations."""
+"""Data-free regression tests for the perturbation and scoring procedures."""
 import unittest
 import numpy as np
 
@@ -60,6 +60,44 @@ class OrderTests(unittest.TestCase):
                 self.assertEqual(a.keys(), b.keys())
                 for k in a:
                     self.assertAlmostEqual(a[k], b[k], places=12)
+
+
+class DecisionTests(unittest.TestCase):
+    def test_equal_accuracy_and_auc_can_mask_changes(self):
+        # One correction and one new error. All four pairs reverse.
+        from decisions import paired_changes
+        a = paired_changes([0, 0, 1, 1], [.1, .9, .2, .8], [.9, .1, .2, .8])
+        self.assertEqual(a['net'], 0)
+        self.assertEqual(a['change'], .5)
+        self.assertEqual(a['net_auc'], 0)
+        self.assertEqual(a['gross'], 1)
+        self.assertEqual(a['loss'], .5)
+
+    def test_threshold_and_pair_ties(self):
+        from decisions import paired_changes
+        a = paired_changes([0, 1], [.4, .6], [.5, .5])
+        self.assertEqual((a['worse'], a['better']), (.5, 0.))
+        self.assertEqual((a['gross'], a['strict']), (.5, 0.))
+        self.assertAlmostEqual(a['distance'], .1)
+        unchanged = paired_changes([0, 1], [.4, .6], [[.4, .4], [.6, .6]])
+        self.assertEqual(unchanged['change'] + unchanged['gross'], 0.)
+        for z in ([[0., np.nan], [.5, .6]], [0., 1.1], [.1]):
+            with self.assertRaises(ValueError):
+                paired_changes([0, 1], [.4, .6], z)
+
+    def test_review_uses_only_the_intact_margin(self):
+        from decisions import review_order, review_block
+        # The first trial has mean score .5 but large margins for both fits.
+        p = np.array([[.1, .49, .7, .3], [.9, .51, .8, .2]])
+        z = np.repeat(p[:, :, None], 2, axis=2)
+        z[:, 1, :] = 1 - z[:, 1, :]
+        self.assertEqual(review_order(p)[0], 1)
+        row = review_block(p, z)
+        np.testing.assert_allclose(row[:4], [.25, .25, .25, .0625])
+        self.assertEqual(row[4+25], row[-1])
+        np.testing.assert_array_equal(review_order([[.5, .5, .2]]), [0, 1, 2])
+        with self.assertRaises(ValueError):
+            review_block(p, z[:, :2, :])
 
 
 if __name__ == "__main__":

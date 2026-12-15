@@ -54,7 +54,7 @@ def prepare(root):
     return tables, groups
 
 
-def load(groups):
+def load(groups, controls=None):
     scores = defaultdict(dict)
     labels = {}
     totals = defaultdict(int)
@@ -89,6 +89,10 @@ def load(groups):
                         after = float(r['cov_repaired'])
                         assert 0 <= before <= 1 and 0 <= after <= 1
                         comparator[c, who, run, seed, draw].append((y, before, after))
+                        if controls is not None:
+                            shift = float(r["shift"])
+                            assert 0 <= shift <= 1
+                            controls[c, who, run, seed, key, draw] = (shift, before, after)
     assert len(comparator) == (SIZE['B'][1] + SIZE['M'][1]) * len(FITS) * 4
     for rows in comparator.values():
         assert count_auc([(y, u) for y, u, _ in rows]) == count_auc(

@@ -1,160 +1,180 @@
-"""Draw the paper figures from verified four-draw and development tables."""
+"""Rebuild both manuscript figures from the paired decision analysis."""
 import argparse
 import csv
-import hashlib
 import json
 from pathlib import Path
 
 import matplotlib
-matplotlib.use("Agg")
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
 import numpy as np
 
-INK, BLUE, GREEN, RED = "#192c3b", "#264d87", "#007568", "#a83d18"
-GREY, LIGHT = "#4a6072", "#d8e1e5"
-plt.rcParams.update({"font.size": 8.8, "font.family": "DejaVu Sans",
-                     "axes.titlesize": 9.6, "axes.titleweight": "bold",
-                     "axes.spines.top": False, "axes.spines.right": False,
-                     "axes.spines.left": False, "axes.edgecolor": GREY,
-                     "text.color": INK, "axes.labelcolor": INK,
-                     "xtick.color": GREY, "ytick.color": INK,
-                     "pdf.fonttype": 42, "mathtext.default": "regular"})
+INK, BLUE, GREEN, ORANGE = '#152e45', '#214e8a', '#006f68', '#b74b21'
+GREY, LIGHT = '#536b7d', '#d7e4ea'
+NAMES = dict(B='Bondi', M='MetroXRAINE', E='Eye-BCI', P='PhysioNet')
+plt.rcParams.update({'font.size': 8.6, 'font.family': 'DejaVu Sans',
+                     'axes.titlesize': 9.5, 'axes.titleweight': 'bold',
+                     'axes.spines.top': False, 'axes.spines.right': False,
+                     'axes.spines.left': False, 'axes.edgecolor': GREY,
+                     'axes.axisbelow': True, 'text.color': INK, 'axes.labelcolor': INK,
+                     'xtick.color': GREY, 'ytick.color': INK, 'xtick.major.size': 0,
+                     'ytick.major.size': 0, 'pdf.fonttype': 42})
 
 
-def extract(four, followup):
-    t = json.loads((four/"summary.json").read_text())["results"]
-    r = json.loads((followup/"Results.json").read_text())
-    path = followup/"Participants.csv"
-    if hashlib.sha256(path.read_bytes()).hexdigest() != r["participants_sha256"]:
-        raise ValueError("Unmatched development table")
-    with path.open(newline="") as stream:
-        rows = [v for v in csv.DictReader(stream) if v["arm"] == "projected"]
-    data = {"four": {}, "residuals": {}}
-    for c, n in zip("EPBM", (31, 30, 17, 27)):
-        if t[c]["intact"]["n"] != n:
-            raise ValueError("Unexpected sample size")
-        data["four"][c] = {k: [t[c][k]["mean"], *t[c][k]["t95"]]
-                           for k in ("intact", "T4", "archived", "residual")}
-        if c in "EP":
-            people = sorted((v for v in rows if v["subject"].startswith(c)),
-                            key=lambda v: v["subject"])
-            v = [float(x["residual"]) for x in people]
-            mu = r["groups"][c]["projected"]["residual"]["mean"]
-            if len(v) != n or abs(np.mean(v)-mu) > 1e-12:
-                raise ValueError("Unexpected development contrast")
-            data["residuals"][c] = v
-    return data
+def extract(directory):
+    tab = json.loads((directory/'summary.json').read_text())
+    review = json.loads((directory/'review.json').read_text())
+    with (directory/'people.csv').open(newline='') as f:
+        rows = list(csv.DictReader(f))
+    values = {}
+    for c, n in zip('BMEP', (17, 27, 31, 30)):
+        projected = tab[c]['projected']
+        r = review[c]['projected']
+        assert projected['change']['n'] == n
+        assert abs(r['change']-projected['change']['mean']) < 1e-12
+        d = values[c] = {key: projected[key]['mean'] for key in ('better', 'worse', 'net')}
+        d.update(ci=projected['net']['t95'], budget=r['budget'],
+                 capture=r['capture']['estimate'], curve=r['curve'])
+        if c in 'BM':
+            def by_person(arm):
+                selected = [u for u in rows if u['cohort'] == c and u['arm'] == arm]
+                scores = {u['subject']: float(u['change']) for u in selected}
+                assert len(selected) == len(scores) == n
+                assert abs(np.mean(list(scores.values()))-tab[c][arm]['change']['mean']) < 1e-12
+                return scores
+            a, b = by_person('shift'), by_person('projected')
+            assert set(a) == set(b)
+            d['points'] = sorted([[a[k], b[k]] for k in a], key=lambda pair: (pair[1], pair[0]))
+    return values
 
 
 def save(fig, path):
-    fig.savefig(path.with_suffix(".pdf"), metadata={"CreationDate": None})
-    fig.savefig(path.with_suffix(".png"), dpi=600)
+    fig.savefig(path.with_suffix('.pdf'), metadata={'CreationDate': None})
+    fig.savefig(path.with_suffix('.png'), dpi=600)
     plt.close(fig)
 
 
-def workflow(fig):
-    a = fig.add_axes([.005, .567, .99, .418])
-    a.set_xlim(0, 1)
-    a.set_ylim(0, 1)
-    a.axis("off")
-    a.text(.01, .94, "(a)  Two ways to score the same surrogate draws",
-           weight="bold", size=9.8)
+def figure1(values, path):
+    fig = plt.figure(figsize=(6.35, 4.65))
+    a = fig.add_axes([0, .565, 1., .43])
+    a.set(xlim=(0, 1), ylim=(0, 1))
+    a.axis('off')
+    a.text(.01, .91, '(a)  Compare the same trials with fixed decoder weights',
+           size=9.8, weight='bold')
     def label(x, y, s, **kw):
-        a.text(x, y, s, ha="center", va="center", **kw)
+        a.text(x, y, s, ha='center', va='center', **kw)
     def arrow(x, y, u, v):
-        a.annotate("", (u,v), (x,y), arrowprops=dict(arrowstyle="-|>", lw=1,
-                   color=GREY, shrinkA=0, shrinkB=0, mutation_scale=9))
-    label(.116, .66, "One EEG trial", weight="bold")
-    label(.116, .47, "C3, Cz, C4\n500 samples")
-    label(.116, .19, r"Intact score $p_i$", color=BLUE)
-    arrow(.116, .343, .116, .264)
-    arrow(.212, .55, .268, .55)
-    label(.422, .69, "Common phase", weight="bold")
-    label(.422, .529, "24 rank and spectral\nprojection steps")
-    arrow(.422, .383, .422, .293)
-    label(.422, .168, "Frozen decoder\n"+r"$D$ scores per trial", color=GREEN)
-    a.plot([.549, .592, .592], [.168, .168, .707], lw=1, color=GREY)
-    arrow(.592, .707, .644, .707)
-    arrow(.592, .168, .644, .168)
-    label(.816, .753, r"Rank each draw $\rightarrow\ T_D$", weight="bold", color=BLUE)
-    label(.816, .613, "Average the AUROCs")
-    label(.816, .281, r"Average first $\rightarrow\ M_D$", weight="bold", color=GREEN)
-    label(.816, .137, "Rank trial means once")
-    a.axhline(.003, color=LIGHT, lw=1)
-
-
-def figure1(table, path):
-    fig = plt.figure(figsize=(6.25, 5.0))
-    workflow(fig)
-    for j, (start, width) in enumerate(((.205, .345), (.627, .355))):
-        ax = fig.add_axes([start, .111, width, .322])
-        ax.set_title(("(b)  Hand discrimination", "(c)  Paired difference")[j],
-                     loc="left", pad=25)
-        ax.axhspan(-.5, 1.5, color="#eff5f6", zorder=-5)
-        ax.axhline(1.5, color=LIGHT, lw=.8)
-        ax.axvline((50, 0)[j], color=GREY, dashes=(3, 2), lw=1)
-        ax.set_axisbelow(True)
-        ax.grid(axis="x", color=LIGHT, lw=.5)
+        a.annotate('', (u, v), (x, y), arrowprops=dict(
+            arrowstyle='-|>', lw=1, color=GREY, shrinkA=0, shrinkB=0, mutation_scale=9))
+    label(.128, .65, 'One EEG trial', weight='bold')
+    label(.128, .422, 'C3, Cz, C4\n500 samples\n2 seconds')
+    arrow(.216, .478, .265, .478)
+    label(.432, .73, 'Intact waveform', weight='bold', color=BLUE)
+    label(.432, .52, 'Common phase', weight='bold', color=GREEN)
+    label(.432, .36, '24 projection steps')
+    label(.432, .135, 'Circular shift control', color=GREY)
+    for x in (.275, .588):
+        a.plot([x, x], [.135, .73], color=LIGHT, lw=1.4)
+    arrow(.597, .478, .64, .478)
+    label(.811, .733, 'Right-hand score', weight='bold')
+    label(.811, .525, 'At 0.5, count both')
+    label(.811, .375, 'directions of change')
+    label(.811, .14, 'Also rank trial pairs', color=GREY)
+    a.axhline(.01, color=LIGHT)
+    left = fig.add_axes([.18, .122, .438, .292])
+    right = fig.add_axes([.693, .122, .287, .292])
+    left.set_title('(b)  Changed decisions', loc='left', pad=26)
+    right.set_title('(c)  Net loss', loc='left', pad=26)
+    for ax in (left, right):
         ax.set_ylim(-.5, 3.5)
-        ax.set_yticks([3, 2, 1, 0], ("Eye-BCI", "PhysioNet", "Bondi", "MetroXRAINE") if not j else [])
-        ax.tick_params(length=0, pad=4)
-        ax.set_xticks([-1,0,1,2,3] if j else [50,55,60,65,70,75])
-        ax.set_xlim((-1.28,3.13) if j else (47.5,75.5))
-        ax.set_xlabel("AUROC difference (pp)" if j else "AUROC (%)", labelpad=4)
-        metrics = (("archived",r"$I-T_4$"),("residual",r"$I-M_4$")) if j else (
-                   ("intact",r"Intact $I$"), ("T4",r"Surrogate $T_4$"))
-        lines = []
-        for (k, title), (color, symbol, face, offset) in zip(
-                metrics, [(BLUE, "o", BLUE, .143), (GREEN, "s", "white", -.143)]):
-            for y, c in enumerate("MBPE"):
-                mid, lo, hi = 100*np.asarray(table[c][k])
-                ax.plot([lo,hi], [y+offset]*2, lw=1.6, color=color)
-                ax.plot(mid, y+offset, marker=symbol, ms=4.8, mew=1.3, mfc=face, mec=color)
-            lines.append(Line2D([], [], color=color, marker=symbol, ms=4.7,
-                                markerfacecolor=face, label=title))
-        ax.legend(handles=lines, loc="lower center", bbox_to_anchor=(.5,1.01),
-                  fontsize=8.4, ncol=2, handlelength=1.2, frameon=False,
-                  handletextpad=.32, columnspacing=1, borderaxespad=0)
+        ax.axhspan(1.5, 3.5, color='#f0f5f7', zorder=-3)
+        ax.grid(axis='x', color=LIGHT, lw=.5)
+        ax.set_yticks(range(4), [NAMES[c] for c in 'PEMB'] if ax is left else [])
+    left.set_xlim(0, 11)
+    left.set_xticks([0, 2, 4, 6, 8, 10])
+    left.set_xlabel('Decisions changed (%)')
+    right.set_xlim(-1.15, 2.35)
+    right.set_xticks([-1, 0, 1, 2])
+    right.set_xlabel('Accuracy loss (pp)')
+    right.axvline(0, color=GREY, dashes=(3, 2), lw=1)
+    for j, c in enumerate('PEMB'):
+        v = values[c]
+        loss, gain, net = (100*v[k] for k in ('worse', 'better', 'net'))
+        left.barh(j, loss, height=.48, color=ORANGE, edgecolor=ORANGE)
+        left.barh(j, gain, height=.48, left=loss, hatch='////', linewidth=.8,
+                  color='#dbf0eb', edgecolor=GREEN)
+        left.text(loss+gain+.25, j, f'{loss+gain:.2f}', va='center', size=8.2)
+        right.plot(100*np.array(v['ci']), [j]*2, lw=1.6, color=BLUE)
+        right.plot(net, j, 'o', ms=5, color=BLUE)
+    legend = [Patch(facecolor=ORANGE, label='Correct to wrong'),
+              Patch(facecolor='#dbf0eb', edgecolor=GREEN, hatch='////', label='Wrong to correct')]
+    fig.legend(handles=legend, ncol=2, loc='center', bbox_to_anchor=(.425, .461),
+               fontsize=8.2, frameon=False, handlelength=1.2, handletextpad=.45, columnspacing=1.3)
+    right.text(.47, 1.12, 'Mean and 95% CI', transform=right.transAxes,
+               color=BLUE, size=8.3, ha='center')
     save(fig, path)
 
 
-def figure2(points, path):
-    fig, axes = plt.subplots(1, 2, figsize=(6.25, 3.05), sharey=True)
-    fig.subplots_adjust(left=.108, right=.985, top=.785, bottom=.19, wspace=.092)
-    for c, ax, name in zip("EP", axes, ("(a)  Eye-BCI", "(b)  PhysioNet")):
-        v = 100*np.asarray(points[c])
-        ax.set_title(name, loc="left", pad=22)
-        ax.text(0, 1.045, f"Mean {v.mean():+.2f} pp     {sum(v<0)}/{len(v)} negative",
-                size=8.7, color=GREY, transform=ax.transAxes)
-        ax.set_ylim(-5, 6.5)
-        ax.set_xlim(0, len(v)+1)
-        ax.set_xticks([1, 5, 10, 15, 20, 25, 30])
-        ax.set_yticks([-4,-2,0,2,4,6])
-        ax.tick_params(length=0, pad=4)
-        ax.grid(axis="y", color=LIGHT, lw=.55)
-        ax.axhline(0, color=INK, lw=.95)
-        for i, delta in enumerate(v, 1):
-            col = GREEN if delta >= 0 else RED
-            ax.plot([i,i], [0,delta], lw=.85, color=col)
-            ax.plot(i,delta,"o" if delta>=0 else "v", ms=3.9, color=col)
-        ax.axhline(v.mean(), color=BLUE, dashes=(4,2.2), lw=1.15)
-        ax.set_xlabel("Participant index", labelpad=5)
-    axes[0].set_ylabel(r"AUROC difference $I-M_{32}$ (pp)", labelpad=4)
+def figure2(values, path):
+    fig = plt.figure(figsize=(6.35, 5.8))
+    for j, c in enumerate('BM'):
+        a = fig.add_axes([.1+.484*j, .606, .393, .267])
+        points = 100*np.asarray(values[c]['points'])
+        a.set_title(('(a)  ', '(b)  ')[j]+NAMES[c], loc='left', pad=8)
+        a.set_xlim(.3, len(points)+.7)
+        a.set_ylim(-1, 19)
+        a.set_yticks([0, 5, 10, 15])
+        a.grid(axis='y', lw=.6, color=LIGHT)
+        a.set_xticks([1, 5, 10, 15, 17] if j == 0 else [1, 5, 10, 15, 20, 25, 27])
+        a.set_xlabel('Participant in ranked order')
+        if not j:
+            a.set_ylabel('Decisions changed (%)')
+        x = np.arange(1, len(points)+1)
+        a.vlines(x, points[:, 0], points[:, 1], color='#8299a9', lw=.95)
+        a.plot(x, points[:, 0], 's', mfc='white', mec=BLUE, ms=4.9, mew=1.1)
+        a.plot(x, points[:, 1], 'o', color=GREEN, ms=3.55)
+    fig.legend(handles=[Line2D([], [], ls='', marker='o', color=GREEN, ms=4.8,
+                              label='Common phase with projection'),
+                        Line2D([], [], ls='', marker='s', mfc='white', mec=BLUE, ms=4.8,
+                              label='Common circular shift')],
+               ncol=2, loc='upper center', bbox_to_anchor=(.515, 1.01),
+               frameon=False, handlelength=1, columnspacing=1.5, fontsize=8.6)
+    for j, group in enumerate(('BM','EP')):
+        a = fig.add_axes([.1+.484*j, .101, .393, .307])
+        a.set_title(('(c)  External cohorts', '(d)  Development cohorts')[j], loc='left', pad=10)
+        a.set(xlim=(-1, 101), ylim=(-2, 102))
+        a.set_xticks([0, 25, 50, 75, 100])
+        a.set_yticks([0, 25, 50, 75, 100])
+        a.grid(lw=.55, color=LIGHT)
+        a.plot([0, 100], [0, 100], linestyle=':', lw=1.2, color=GREY)
+        a.set_xlabel('Trials inspected (%)')
+        if not j:
+            a.set_ylabel('Changes captured (%)')
+        for c, col, marker, style in zip(group, [BLUE, ORANGE], ['o', 's'], ['-', '--']):
+            row = values[c]
+            a.plot(range(101), 100*np.array(row['curve']), linestyle=style,
+                   color=col, lw=1.5, label=NAMES[c])
+            a.plot(100*row['budget'], 100*row['capture'], marker,
+                   ms=5.6, mec='white', mew=.65, color=col)
+        a.legend(loc='lower right', frameon=True, framealpha=1, edgecolor='white',
+                 fontsize=8.1, handlelength=1.8, borderpad=.25)
     save(fig, path)
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Assertions must be enabled for data checks')
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--tables", nargs=2, type=Path, metavar=("FOUR", "DEVELOPMENT"))
-    source.add_argument("--values", type=Path, help="Previously exported plotting values")
-    parser.add_argument("output", type=Path)
+    source.add_argument('--tables', type=Path, help='Output folder from decisions.py')
+    source.add_argument('--values', type=Path, help='Previously exported values.json')
+    parser.add_argument('output', type=Path)
     args = parser.parse_args()
-    values = extract(*args.tables) if args.tables else json.loads(args.values.read_text())
+    values = extract(args.tables) if args.tables else json.loads(args.values.read_text())
     args.output.mkdir(exist_ok=False, parents=True)
     if args.tables:
-        # This export contains individual contrasts. Keep it with the local analysis.
-        (args.output/"values.json").write_text(json.dumps(values, indent=2, allow_nan=False))
-    figure1(values["four"], args.output/"Figure1")
-    figure2(values["residuals"], args.output/"Figure2")
+        (args.output/'values.json').write_text(json.dumps(values, indent=2, allow_nan=False))
+    figure1(values, args.output/'Figure1')
+    figure2(values, args.output/'Figure2')
