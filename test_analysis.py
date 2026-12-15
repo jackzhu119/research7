@@ -73,6 +73,14 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(a['gross'], 1)
         self.assertEqual(a['loss'], .5)
 
+    def test_cancelled_rates_are_ties(self):
+        from decisions import count_rate
+        # Residue from averaging differences when the counts are 7 vs 7.
+        self.assertEqual(count_rate(1.7347234759768072e-19, 1800), 0)
+        self.assertEqual(count_rate(7/1800, 1800), 7/1800)
+        with self.assertRaises(ValueError):
+            count_rate(.125, 10)
+
     def test_threshold_and_pair_ties(self):
         from decisions import paired_changes
         a = paired_changes([0, 1], [.4, .6], [.5, .5])

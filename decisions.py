@@ -130,6 +130,14 @@ def average(rows):
     return {k: float(np.mean([row[k] for row in rows])) for k in rows[0]}
 
 
+def count_rate(rate, denominator):
+    """Recover the exact discrete rate for an equal-sized set of blocks."""
+    count = round(rate * denominator)
+    if abs(rate * denominator - count) > 1e-8:
+        raise ValueError("Unequal block sizes or incompatible denominator")
+    return count / denominator
+
+
 def study(root, output):
     """Replay on the same authorised input folders as four_draw and aggregate."""
     tables, groups = prepare(root)
@@ -156,6 +164,9 @@ def study(root, output):
             results[c, name, who, seed].append(row)
             return row
         arrays[c, 'projected', who, run][seed] = x, z
+        if c in 'BM':
+            n = 24 if c == 'B' else 30
+            assert len(y) == n and y.sum() == n//2
         p = add('projected', x, z)
         m = add('mean4', x, z.mean(axis=1))
         old = block(y, x, z)
@@ -195,6 +206,19 @@ def study(root, output):
         if (c, arm, who) not in persons:
             persons[c, arm, who] = average([blocks[c, arm, who, f] for f in FITS])
     assert {(c, who) for c, arm, who in persons} == set(tables)
+    # With balanced, equal-sized external runs, the participant weights
+    # reduce to integer counts. Keep exact ties when reporting directions.
+    for (c, arm, who), row in persons.items():
+        if c in 'BM':
+            n = 24 if c == 'B' else 30
+            reps = sum(len(results[c, arm, who, f]) for f in FITS)
+            reps *= 1 if arm == 'mean4' else 4
+            for name, value in row.items():
+                if name == 'distance':
+                    continue
+                pairs = name in ('auc', 'auc_after', 'loss', 'gain', 'gross', 'strict', 'net_auc')
+                units = 2*(n//2)**2 if pairs else n
+                row[name] = count_rate(value, reps * units)
     for k, (i, t) in tables.items():
         p = persons[k[0], 'projected', k[1]]
         assert abs(p['auc']-i) < 1e-12 and abs(p['auc_after']-t) < 1e-12
